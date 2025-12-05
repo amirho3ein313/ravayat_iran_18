@@ -1,0 +1,3128 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>🇮🇷 روایت ایران 🇮🇷</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; }
+    body{font-family:'Vazirmatn',sans-serif; background:linear-gradient(to top left,#f5f5f5,#e0f7fa); color:#222; margin:0; direction:rtl; overflow-x:hidden; transition:0.5s;}
+header{display:flex; justify-content:space-between; align-items:center; padding:1rem 2rem; background:#016064; color:#fff; box-shadow:0 2px 8px rgba(0,0,0,0.25); position:sticky; top:0; z-index:110;}
+.menu{font-size:2rem; cursor:pointer; user-select:none; order:0; margin-left:auto; padding:0.2rem 0.5rem; border-radius:8px; transition:background-color 0.3s ease;}
+.menu:hover{background-color:rgba(255,255,255,0.2);}
+nav{position:fixed; top:0; left:-70%; width:70%; height:100%; background-color:rgba(1,96,100,0.95); color:#fff; padding:2rem; transition:left 0.4s ease; z-index:120; backdrop-filter:blur(8px); overflow-y:auto; box-shadow:4px 0 12px rgba(0,0,0,0.3); border-top-right-radius:24px; border-bottom-right-radius:24px;}
+nav.show{left:0;}
+nav div{margin:1.6rem 0; cursor:pointer; font-size:1.4rem; border-bottom:1px solid rgba(255,255,255,0.25); padding-bottom:0.7rem; user-select:none; transition:color 0.3s;}
+nav div:hover{color:#4fd1c5;}
+main{padding:2rem 1.5rem; max-width:100%; margin:auto; min-height:80vh;}
+.section{margin-bottom:3rem; background:#fff; border-radius:18px; padding:2rem; box-shadow:0 12px 28px rgba(0,0,0,0.1); transition:transform 0.3s ease, box-shadow 0.3s ease;}
+.section:hover{box-shadow:0 18px 38px rgba(0,0,0,0.15); transform:translateY(-5px);}
+.hidden{display:none !important;}
+textarea,input[type="text"],input[type="password"]{width:100%; padding:1rem; margin:0.7rem 0 1.3rem 0; border-radius:12px; border:1.6px solid #b2dfdb; font-size:1.1rem; resize:vertical; transition:border-color 0.3s ease; font-family:'Vazirmatn',sans-serif;}
+textarea:focus,input[type="text"]:focus,input[type="password"]:focus{outline:none; border-color:#009688; box-shadow:0 0 8px #4db6ac;}
+button{background-color:#00796b; color:#fff; border:none; padding:0.8rem 2.2rem; border-radius:14px; cursor:pointer; font-size:1.1rem; margin-top:0.5rem; transition:background 0.3s, transform 0.2s ease; font-family:'Vazirmatn',sans-serif; box-shadow:0 6px 10px rgba(0,121,107,0.4);}
+button:hover{background-color:#004d40; transform:translateY(-3px); box-shadow:0 10px 20px rgba(0,121,107,0.6);}
+.card{text-align:right; background-color:#f1f9f9; border-radius:20px; padding:1.5rem 1.8rem; margin-top:1.8rem; position:relative; box-shadow:0 8px 18px rgba(0,0,0,0.08); font-size:1.05rem; color:#004d40; transition:box-shadow 0.3s ease; word-wrap:break-word; overflow-wrap:break-word; white-space:normal;}
+.card:hover{box-shadow:0 12px 28px rgba(0,0,0,0.12);}
+.reaction-btns{display:flex; gap:0.4rem; margin-top:0.4rem; font-weight:700; font-size:0.65rem;}
+.reaction-btns button{background-color:#e0f2f1; border:1.5px solid #009688; border-radius:14px; padding:0.3rem 0.8rem; cursor:pointer; user-select:none; color:#00796b; box-shadow:0px 3px 6px rgba(0,121,107,0.2); transition:background-color 0.3s,color 0.3s; font-size:0.6rem; font-weight:600;}
+.reaction-btns button:hover{background-color:#00796b; color:#e0f2f1;}
+.admin-btns{position:absolute; left:10px; top:10px; display:flex; gap:0.5rem;}
+.admin-btns button{font-size:0.85rem; padding:0.3rem 0.6rem; border-radius:12px; border:none; background-color:#004d40; color:white; cursor:pointer; box-shadow:0 2px 6px rgba(0,77,64,0.7); transition:background-color 0.3s ease;}
+.admin-btns button:hover{background-color:#00796b;}
+#footer{text-align:center; font-size:0.9rem; padding:1.5rem; color:#444; border-top:1px solid #ccc; background:#f0f0f0;}
+.img-commander{width:100%; max-height:220px; object-fit:cover; border-radius:16px; margin-top:0.8rem; box-shadow:0 6px 14px rgba(0,0,0,0.12);}
+
+/* ---------- NEW FEATURES ---------- */
+/* Dark mode */
+body.dark{background:#0b0f12 !important; color:#e6f3ef !important;}
+body.dark .section{background:#0f1720 !important; color:#e6f3ef !important; box-shadow:0 8px 24px rgba(0,0,0,0.6) !important;}
+body.dark header{background:linear-gradient(90deg,#001e1e,#003735) !important;}
+body.dark nav{background-color:rgba(0,26,26,0.95) !important;}
+#darkToggleBtn{position:fixed; bottom:20px; left:20px; background:#00796b; color:#fff; padding:12px 18px; border-radius:14px; cursor:pointer; z-index:9999; box-shadow:0 4px 12px rgba(0,0,0,0.4); transition:0.3s;}
+#darkToggleBtn:hover{transform:scale(1.05);}
+
+/* SPLASH */
+#splash{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at center,#001418,#002b36 80%);z-index:999999;perspective:1500px;overflow:hidden;}
+.splash-inner{text-align:center;transform-style:preserve-3d;color:#fff;}
+.logo-img{width:150px;height:150px;opacity:0;transform:rotateY(180deg) scale(0.3) translateY(-50px);border-radius:24px;box-shadow:0 12px 30px rgba(0,0,0,0.5);}
+.logo-text{font-size:2rem;font-weight:900;margin-top:12px;opacity:0;transform:translateY(20px);}
+.slogan{margin-top:8px;font-size:1.1rem;opacity:0;transform:translateY(30px);}
+.splash-animate .logo-img{animation:logoFlyIn 1.2s cubic-bezier(.17,.95,.38,1.2) forwards;}
+.splash-animate .logo-text{animation:textPop 1s 0.5s forwards;}
+.splash-animate .slogan{animation:sloganRise 1s 1s forwards;}
+@keyframes logoFlyIn{0%{opacity:0;transform:rotateY(180deg) scale(0.3) translateY(-50px);}50%{opacity:1;transform:rotateY(0deg) scale(1.2) translateY(-10px);}100%{opacity:1;transform:rotateY(0deg) scale(1) translateY(0);}}
+@keyframes textPop{0%{opacity:0;transform:scale(0.5) translateY(20px);}100%{opacity:1;transform:scale(1) translateY(0);}}
+@keyframes sloganRise{0%{opacity:0;transform:translateY(30px);}100%{opacity:1;transform:translateY(0);}}
+.splash-fade{animation:splashOut 1.5s ease forwards;}
+@keyframes splashOut{0%{opacity:1;transform:scale(1);filter:blur(0);}100%{opacity:0;transform:scale(1.3) rotateX(15deg);filter:blur(18px);visibility:hidden;}}
+
+/* Exit animation */
+.exit-fade{animation:exitFade 1s forwards;}
+@keyframes exitFade{0%{opacity:1; transform:scale(1);}50%{opacity:0.6; transform:scale(1.2) rotateY(10deg);}100%{opacity:0; transform:scale(0.5) rotateX(90deg); visibility:hidden;}}
+.fade-up{opacity:0; transform:translateY(20px); transition:all 0.8s ease-out;}
+.fade-up.show{opacity:1; transform:translateY(0);}
+.modal-backdrop{position:fixed; inset:0; background:rgba(0,0,0,0.5); display:flex; align-items:center; justify-content:center; z-index:99998;}
+.login-modal{background:linear-gradient(180deg,#fff,#f7f7f7); padding:20px; border-radius:12px; width:92%; max-width:420px; box-shadow:0 12px 30px rgba(0,0,0,0.25); transform:translateY(20px); opacity:0; transition:all 0.36s cubic-bezier(.2,.9,.3,1);}
+.login-modal.show{transform:translateY(0); opacity:1;}
+.login-modal h3{margin-top:0; color:#004d40;}
+.login-btns{display:flex; gap:8px; justify-content:flex-end;}
+#cameraFeed{border-radius:12px; width:100%; max-height:420px; background:#000;}
+
+    body {
+      font-family: 'Vazirmatn', sans-serif;
+      background: linear-gradient(to top left, #f5f5f5, #e0f7fa);
+      color: #222;
+      margin: 0;
+      direction: rtl;
+      overflow-x: hidden;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      background: #016064;
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+      position: sticky;
+      top: 0;
+      z-index: 110;
+    }
+    .menu {
+      font-size: 2rem;
+      cursor: pointer;
+      user-select: none;
+      order: 0;
+      margin-left: auto;
+      padding: 0.2rem 0.5rem;
+      border-radius: 8px;
+      transition: background-color 0.3s ease;
+    }
+    .menu:hover {
+      background-color: rgba(255,255,255,0.2);
+    }
+    nav {
+      position: fixed;
+      top: 0;
+      left: -70%;
+      width: 70%;
+      height: 100%;
+      background-color: rgba(1, 96, 100, 0.95);
+      color: #fff;
+      padding: 2rem;
+      transition: left 0.4s ease;
+      z-index: 120;
+      backdrop-filter: blur(8px);
+      overflow-y: auto;
+      box-shadow: 4px 0 12px rgba(0,0,0,0.3);
+      border-top-right-radius: 24px;
+      border-bottom-right-radius: 24px;
+    }
+    nav.show {
+      left: 0;
+    }
+    nav div {
+      margin: 1.6rem 0;
+      cursor: pointer;
+      font-size: 1.4rem;
+      border-bottom: 1px solid rgba(255,255,255,0.25);
+      padding-bottom: 0.7rem;
+      user-select: none;
+      transition: color 0.3s;
+    }
+    nav div:hover {
+      color: #4fd1c5;
+    }
+    main {
+      padding: 2rem 1.5rem;
+      max-width: 100%;
+      margin: auto;
+      min-height: 80vh;
+    }
+    .section {
+      margin-bottom: 3rem;
+      background: #fff;
+      border-radius: 18px;
+      padding: 2rem;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+/* کارت مکان امن */
+.safe-card {
+  background: #ffffffcc;
+  padding: 16px;
+  border-radius: 14px;
+  margin-top: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  color: #023c36;
+}
+
+/* عنوان و آدرس */
+.safe-card h3 { margin: 0 0 6px; font-size: 1.15rem; }
+.safe-card p.addr { margin: 0 0 12px; color:#2e7d73; font-size:0.98rem; }
+
+/* گرید تامبنِیل‌ها */
+.thumbs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 10px;
+  align-items: stretch;
+}
+.thumbs button {
+  border: none;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.06);
+}
+.thumbs img {
+  display:block;
+  width:100%;
+  height:110px;           /* uniform height for thumbnails */
+  object-fit:cover;       /* keep image cropped nicely */
+  vertical-align:middle;
+  transition: transform .25s ease;
+}
+.thumbs button:hover img { transform: scale(1.03); }
+
+/* modal (overlay) */
+.safe-modal {
+  position: fixed;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.75);
+  z-index: 99999;
+}
+.safe-modal.show { display:flex; }
+
+/* modal content */
+.safe-modal .viewer {
+  max-width: 92%;
+  max-height: 88%;
+  background: #0b0f12;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  align-items:center;
+}
+
+/* big image */
+.safe-modal .img-wrap {
+  width: 100%;
+  max-height: calc(88vh - 140px);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+}
+.safe-modal img.big {
+  max-width:100%;
+  max-height:100%;
+  object-fit:contain;
+  border-radius:8px;
+}
+
+/* controls */
+.controls {
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+}
+.controls .btn {
+  background:#ffffff10;
+  border:1px solid #ffffff22;
+  color:#fff;
+  padding:8px 12px;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:700;
+}
+.controls .dots { flex:1; text-align:center; }
+.controls .dot {
+  display:inline-block;
+  width:9px;height:9px;border-radius:50%;
+  background:#ffffff55;margin:0 4px;cursor:pointer;
+}
+.controls .dot.active { background:#fff; }
+
+/* responsive tweaks */
+@media (max-width:520px){
+  .thumbs img { height:88px; }
+  .controls .btn { padding:7px 9px; font-size:0.95rem; }
+}
+
+    .section:hover {
+      box-shadow: 0 18px 38px rgba(0,0,0,0.15);
+      transform: translateY(-5px);
+    }
+    .hidden {
+      display: none !important;
+    }
+    textarea, input[type="text"], input[type="password"] {
+      width: 100%;
+      padding: 1rem;
+      margin: 0.7rem 0 1.3rem 0;
+      border-radius: 12px;
+      border: 1.6px solid #b2dfdb;
+      font-size: 1.1rem;
+      resize: vertical;
+      transition: border-color 0.3s ease;
+      font-family: 'Vazirmatn', sans-serif;
+    }
+    textarea:focus, input[type="text"]:focus, input[type="password"]:focus {
+      outline: none;
+      border-color: #009688;
+      box-shadow: 0 0 8px #4db6ac;
+    }
+    button {
+      background-color: #00796b;
+      color: #fff;
+      border: none;
+      padding: 0.8rem 2.2rem;
+      border-radius: 14px;
+      cursor: pointer;
+      font-size: 1.1rem;
+      margin-top: 0.5rem;
+      transition: background 0.3s, transform 0.2s ease;
+      font-family: 'Vazirmatn', sans-serif;
+      box-shadow: 0 6px 10px rgba(0, 121, 107, 0.4);
+    }
+    button:hover {
+      background-color: #004d40;
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(0, 121, 107, 0.6);
+    }
+
+    .comment, .message-box {
+     word-break: break-word;
+     overflow-wrap: anywhere;
+     white-space: normal;
+    }
+    .card {
+      text-align: right;
+      background-color: #f1f9f9;
+      border-radius: 20px;
+      padding: 1.5rem 1.8rem;
+      margin-top: 1.8rem;
+      position: relative;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+      font-size: 1.05rem;
+      color: #004d40;
+      transition: box-shadow 0.3s ease;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+      white-space: normal;
+    }
+    .card:hover {
+      box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+    }
+.reaction-btns {
+  display: flex;
+  gap: 0.4rem;              /* کمی فاصله بین دکمه‌ها بیشتر */
+  margin-top: 0.4rem;       /* فاصله بالا بیشتر */
+  font-weight: 700;
+  font-size: 0.65rem;       /* متن کلی کمی بزرگ‌تر */
+}
+
+.reaction-btns button {
+  background-color: #e0f2f1;
+  border: 1.5px solid #009688;
+  border-radius: 14px;      /* گردی دکمه کمی بیشتر */
+  padding: 0.3rem 0.8rem;   /* فضای داخلی بیشتر */
+  cursor: pointer;
+  user-select: none;
+  color: #00796b;
+  box-shadow: 0px 3px 6px rgba(0, 121, 107, 0.2);  /* سایه کمی بیشتر */
+  transition: background-color 0.3s, color 0.3s;
+  font-size: 0.6rem;        /* اندازه فونت داخل دکمه بزرگ‌تر */
+  font-weight: 600;
+}
+/* ورودی‌ها */
+.new-modal input{
+    width:100%;
+    padding:12px;
+    border-radius:12px;
+    border:1.5px solid #80cbc4; /* سبز خیلی ملایم */
+    background:#e0f2f1;         /* سبز آبی روشن */
+    color:#004d40;
+    margin-top:10px;
+    font-size:1rem;
+}
+
+.new-modal input::placeholder{
+    color:#00695c;
+}
+.captcha-refresh{
+    padding:8px 12px;
+    background:#00796b;
+    color:#fff;
+    border-radius:12px;
+    cursor:pointer;
+    transition:0.2s;
+}
+.captcha-refresh:hover{
+    background:#004d40;
+}
+
+.reaction-btns button:hover {
+  background-color: #00796b;
+  color: #e0f2f1;
+}
+
+
+    .admin-btns {
+      position: absolute;
+      left: 10px;
+      top: 10px;
+      display: flex;
+      gap: 0.5rem;
+    }
+    .admin-btns button {
+      font-size: 0.85rem;
+      padding: 0.3rem 0.6rem;
+      border-radius: 12px;
+      border: none;
+      background-color: #004d40;
+      color: white;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(0, 77, 64, 0.7);
+      transition: background-color 0.3s ease;
+    }
+    .admin-btns button:hover {
+      background-color: #00796b;
+    }
+    #footer {
+      text-align: center;
+      font-size: 0.9rem;
+      padding: 1.5rem;
+      color: #444;
+      border-top: 1px solid #ccc;
+      background: #f0f0f0;
+    }
+    .img-commander {
+      width: 100%;
+      max-height: 220px;
+      object-fit: cover;
+      border-radius: 16px;
+      margin-top: 0.8rem;
+      box-shadow: 0 6px 14px rgba(255, 255, 255, 0.12);
+    }
+    .commander-buttons {
+      margin-top: 1rem;
+      display: flex;
+      gap: 0.8rem;
+      justify-content: flex-start;
+      flex-wrap: wrap;
+    }
+    .commander-buttons button {
+      flex: 1 1 auto;
+      min-width: 0px;
+      background-color: #004d40;
+      border-radius: 20px;
+      color: #a5d6a7;
+      font-weight: 600;
+      font-size: 1.1rem;
+      padding: 0.7rem 0;
+      box-shadow: 0 5px 15px rgba(0,77,64,0.3);
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+    .commander-buttons button:hover {
+      background-color: #00796b;
+      color: #e0f2f1;
+    }
+    .commander-count {
+      margin-top: 0.3rem;
+      font-weight: 700;
+      font-size: 1rem;
+      color: #004d40;
+      user-select: none;
+      text-align: center;
+    }
+    .radio-labels {
+      margin-bottom: 1rem;
+      font-size: 1.1rem;
+      user-select: none;
+    }
+    .radio-labels label {
+      margin-left: 1.4rem;
+      cursor: pointer;
+    }
+    input[type=radio] {
+      transform: scale(1.3);
+      cursor: pointer;
+      vertical-align: middle;
+      margin-left: 0.3rem;
+    }
+    #nameField {
+      margin-top: 0;
+    }
+#newLoginBack {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0,0,0,0.5);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1000;
+}
+/* --- SAFE PLACE CARDS --- */
+.safe-card {
+  background: #e0f7fa;
+  padding: 20px;
+  border-radius: 16px;
+  margin-top: 20px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+.safe-card h3 {
+  margin: 0 0 10px 0;
+  color: #004d40;
+}
+
+/* --- SLIDER STYLE --- */
+.slider {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 14px;
+  margin-top: 15px;
+}
+
+.slides {
+  display: flex;
+  width: 300%;
+  animation: slide 9s infinite;
+}
+
+.slides img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+@keyframes slide {
+  0%   { transform: translateX(0%); }
+  33%  { transform: translateX(0%); }
+
+  33%  { transform: translateX(-100%); }
+  66%  { transform: translateX(-100%); }
+
+  66%  { transform: translateX(-200%); }
+  100% { transform: translateX(-200%); }
+}
+
+.new-modal {
+    background-color: #fff;
+    padding: 25px 30px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 20px;
+    width: 350px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.35);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo-animate {
+    width: 100px;
+    height: 100px;
+    background-image: url("https://median.co/api/v2/assets/signed-url?url=https%3A%2F%2Fs3.amazonaws.com%2Fgonativeio%2Fapp_files%2Fkrrmnqz%2Fapp_icon_android.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+#modalTitle {
+    text-align: center;
+    color: #000;
+    margin-bottom: 15px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.new-modal input {
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.new-btn {
+    width: 100%;
+    padding: 12px;
+    margin: 6px 0;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 15px;
+    color: #fff;
+}
+
+#loginBox2 .button-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+#loginBox2 .button-row .new-btn { flex: 1; }
+#loginBox2 .button-row .login-btn { background-color: #1976d2; }
+#loginBox2 .button-row .guest-btn { background-color: #455a64; }
+
+.captcha-box {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.captcha {
+    width: 120px;
+    height: 40px;
+    border: 1px solid rgba(0, 77, 64, 0.7);
+    border-radius: 8px;
+    background-color: #00796b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 18px;
+    letter-spacing: 2px;
+    transition: transform 0.3s ease;
+}
+
+.captcha.update { transform: rotateY(360deg); }
+
+.captcha-refresh {
+    margin-left: 0px;  /* کمتر کردن فاصله */
+    cursor: pointer;
+    border: none;
+    background-color: rgba(0, 77, 64, 0.7);
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+
+.captcha-refresh:hover { background-color: #00796b; }
+
+.error { color: #c62828; font-size: 14px; margin-top: 5px; }
+.success { color: #2e7d32; font-size: 14px; margin-top: 5px; }
+
+
+  </style>
+  
+</head>
+<body>
+  <div id="splash">
+  <div class="splash-inner">
+    <img src="https://median.co/api/v2/assets/signed-url?url=https%3A%2F%2Fs3.amazonaws.com%2Fgonativeio%2Fapp_files%2Fkrrmnqz%2Fapp_icon_android.png" class="logo-img" alt="لوگو">
+    <div class="logo-text">🇮🇷 روایت ایران 🇮🇷</div>
+    <div class="slogan">روایت مردم، صدای قلب و خاک ...</div>
+  </div>
+</div>
+<header style="display:flex; justify-content:space-between; align-items:center; padding:0 10px; height:75px;">
+  <div class="menu" onclick="toggleMenu()" style="margin-right:5px;">☰</div>
+  <h1 style="margin:0 15px;">🇮🇷 روایت ایران 🇮🇷</h1>
+  <div style="display:flex; gap:12px; align-items:center; margin-left:5px;">
+    <button id="openLoginBtn" onclick="openLogin()" 
+            style="background:transparent; border:1px solid rgba(255,255,255,0.15); padding:6px 10px; border-radius:10px; color:#fff;">
+      ورود
+    </button>
+  </div>
+</header>
+
+<nav id="menu">
+  <div onclick="showSection('expand')">📝 گسترش جمله</div>
+  <div onclick="showSection('messages')">📬 پیام‌ها</div>
+  <div onclick="showSection('commanders')">🎖️ یاد شهدا</div>
+  <div onclick="showSection('feelings')">💌 دلنوشته‌ها</div>
+  <div onclick="showSection('feedback')">💬 نظرات</div>
+  <div onclick="showSection('adminLogin')">🔑 ورود مدیریت</div>
+  <div onclick="showSection('about')">ℹ️ درباره ما</div>
+  <div onclick="showSection('safePlaces')">🏢 مکان‌های امن</div>
+  <div onclick="showSection('smartCamera')">📷 دوربین هوشمند</div>
+  <div onclick="showSection('contactUs')">📞 ارتباط با ما</div>
+  <div onclick="showSection('mosqueList')">🕌 مساجد محله</div>
+  <div onclick="showSection('podcast')">🎧 صدا ایران</div>
+  <div onclick="showSection('games')">🎮 بازی و سرگرمی</div>
+  <div onclick="openExitPopup()" style="cursor: pointer;">🚪 خروج از برنامه</div>
+
+
+</nav>
+<main>
+  <div id="expand" class="section">
+    <h2>به روایت ایران خوش‌آمدید.</h2>
+    <p>اینجا می‌توانید دیدگاه‌های خود را با ما به اشتراک بگذارید و نظرات دیگران را ببینید.</p>
+    <h4>( جمله زیر را ادامه بده )</h4>
+    <p><strong>🔰ما در جنگ با رژیم صهیونیستی ، جنگ رو ...</strong></p>
+    <textarea id="expandText" placeholder="ادامه جمله رو بنویس..."></textarea>
+    <div class="radio-labels">
+      <label><input type="radio" name="anon" value="yes" checked> ناشناس</label>
+      <label><input type="radio" name="anon" value="no"> با نام</label>
+    </div>
+    <input id="nameField" class="hidden" type="text" placeholder="نام شما" />
+    <button onclick="submitExpansion()">ارسال</button>
+    <div id="expansions"></div>
+  </div>
+
+  <div id="messages" class="section hidden">
+    <h2>پیام‌های مردم</h2>
+    <div id="messageList"></div>
+  </div>
+
+<div id="darkToggleBtn" onclick="toggleDarkMode()">🌙 حالت شب</div>
+
+
+<div id="newLoginBack" class="new-backdrop hidden">
+    <div id="newModal" class="new-modal">
+
+        <!-- لوگو -->
+        <div class="logo-animate"></div>
+
+        <h3 id="modalTitle">ورود به روایت ایران</h3>
+
+        <!-- 🔰 login -->
+        <div id="loginBox2">
+            <input id="logUser2" type="text" placeholder="نام کاربری یا شماره">
+            <input id="logPass2" type="password" placeholder="رمز عبور">
+
+            <div class="captcha-box">
+                <div id="loginCaptcha2" class="captcha"></div>
+                <button class="captcha-refresh" onclick="makeLoginCaptcha2()">⟳</button>
+            </div>
+
+            <input id="loginCaptchaInput2" type="text" placeholder="کپچا را وارد کنید">
+
+            <div class="button-row">
+                <button class="new-btn login-btn" onclick="doLogin2()">ورود</button>
+                <button class="new-btn guest-btn" onclick="guestLogin2()">ورود مهمان</button>
+            </div>
+
+            <div id="loginMsg2"></div>
+        </div>
+
+        <!-- 🔰 register -->
+        <div id="registerBox2" class="hidden">
+            <input id="regUser2" type="text" placeholder="نام کاربری یا شماره">
+            <input id="regPass2" type="password" placeholder="رمز عبور">
+            <input id="regPass22" type="password" placeholder="تکرار رمز">
+
+            <div class="captcha-box">
+                <div id="regCaptcha2" class="captcha"></div>
+                <button class="captcha-refresh" onclick="makeRegCaptcha2()">♻️</button>
+            </div>
+
+            <input id="regCaptchaInput2" type="text" placeholder="کپچا را وارد کنید">
+
+            <div id="regMsg2"></div>
+
+            <button class="new-btn" onclick="doRegister2()">ثبت‌نام</button>
+        </div>
+
+        <hr>
+
+        <button class="new-btn" onclick="switchRegister2()">ثبت‌نام</button>
+        <button class="new-btn" style="background:#c62828" onclick="closeLogin2()">بستن</button>
+
+    </div>
+</div>
+
+<div id="safePlaces" class="section hidden">
+  <h2>🏢 مکان‌های امن محله</h2>
+  
+  <!-- آیکون اسکن لوکیشن -->
+<div style="text-align:center; margin:20px 0;">
+    <svg width="95" height="95" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+
+        <!-- حلقه‌های اسکن -->
+        <circle cx="60" cy="60" r="50" stroke="#3b82f6" stroke-width="4" fill="none" opacity="0.3" />
+        <circle cx="60" cy="60" r="35" stroke="#3b82f6" stroke-width="3" fill="none" opacity="0.4" />
+        <circle cx="60" cy="60" r="20" stroke="#3b82f6" stroke-width="3" fill="none" opacity="0.5" />
+
+        <!-- خط اسکن چرخشی -->
+        <path d="M60 60 L60 10"
+              stroke="#60a5fa"
+              stroke-width="4"
+              stroke-linecap="round"
+              opacity="0.9">
+            <animateTransform attributeType="xml"
+                              attributeName="transform"
+                              type="rotate"
+                              from="0 60 60"
+                              to="360 60 60"
+                              dur="3s"
+                              repeatCount="indefinite" />
+        </path>
+
+        <!-- نقطه مرکز -->
+        <circle cx="60" cy="60" r="6" fill="#2563eb" />
+
+        <!-- پین موقعیت -->
+        <path d="M60 32c-8 0-14 6-14 14 0 10 14 25 14 25s14-15 14-25c0-8-6-14-14-14z"
+              fill="#ef4444" stroke="#b91c1c" stroke-width="1.5" />
+
+        <circle cx="60" cy="46" r="5" fill="white"/>
+    </svg>
+
+    <p style="font-size: 18px; margin-top:10px;">
+        <strong>📍 موقعیت شما شناسایی شد:</strong>
+    </p>
+    <p style="font-size: 18px; margin-top:10px;">
+        <strong>🗺️ منطقه ۱۸ تهران</strong>
+    </p>
+</div>
+
+
+  <!-- مثال کارت: هر کارت با data-images آرایهٔ url دارد -->
+  <div class="safe-card" data-images='[
+    "https://tehranmoble.ir/blog/wp-content/uploads/New-Project-2024-07-01T134647.286.jpg",
+    "https://api2.kojaro.com/media/2024-10-0f76e7cd-6c04-4f7b-8034-9a75d75f7570-67c46119c1067c5ba768e2a8?w=1920&q=80",
+    "https://www.hamtimi.com/wp-content/uploads/2023/04/3dzPje5r7zViht4hndGBguYTADrivO95g3t8eJpi-optimized.jpg"
+  ]'>
+
+    <h4>🟦 مجموعه‌های ورزشی استاندارد (مهم‌ترین پناهگاه‌ها)</h4>
+    <h3>🛡️ مجموعه ورزشی تختی</h3>
+    <p class="addr">📍 آدرس: تولید دارو، خیابان تختی</p>
+    <p class="addr">✔️ ویژگی: یکی از بزرگ‌ترین و استانداردترین مجموعه‌های ورزشی منطقه؛ مناسب برای تخلیه امن، دارای سالن مقاوم و فضای باز</p>
+
+    <div class="thumbs"></div>
+  </div>
+
+  <!-- نمونهٔ کارت دوم -->
+  <div class="safe-card" data-images='[
+    "https://static.neshanmap.ir/places/images/cec/172844_400293--%D8%A8%D9%88%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B1%D9%88%D9%86%D8%AF.jpeg",
+    "https://static.neshanmap.ir/places/images/cec/172844_400294--%D8%A8%D9%88%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B1%D9%88%D9%86%D8%AF.jpeg",
+    "https://static.neshanmap.ir/places/images/cec/172844_400296_Thumbnail.jpeg"
+  ]'>
+    <h4>🟩 بوستان بزرگ اروند( پارک منطه ۱۸ )</h4>
+    <h3>🌳 بوستان بزرگ اروند</h3>
+    <p class="addr">📍 آدرس: خلیج‌فارس جنوبی، نزدیک بزرگراه آزادگان</p>
+
+    <div class="thumbs"></div>
+  </div>
+
+  <!-- نمونهٔ کارت دوم -->
+  <div class="safe-card" data-images='[
+    "https://static.neshanmap.ir/places/images/8e2/178459_415209--%D8%A8%D9%88%D8%B3%D8%AA%D8%A7%D9%86-%D9%82%D8%A7%D8%A6%D9%85.jpeg",
+    "https://static.neshanmap.ir/places/images/36f/2386139_10612926_Thumbnail.jpeg",
+    "https://static.neshanmap.ir/places/images/8fa/2351516_10425664--%D8%A2%D8%A8%D8%AE%D9%88%D8%B1%DB%8C-%D8%A8%D9%88%D8%B3%D8%AA%D8%A7%D9%86-%D9%84%D9%88%D8%A7%D8%B3%D8%A7%D9%86%DB%8C.jpeg"
+  ]'>
+    <h4>✅ دیگر بوستان های بزرگ (  نزدیک منطه ۱۸ )</h4>
+    <h3>🌳 بوستان اخوان</h3>
+    <p class="addr">📍 آدرس: یافت‌آباد جنوبی، خیابان باقری</p>
+
+    <div class="thumbs"></div>
+  </div>
+
+  <!-- نمونهٔ کارت دوم -->
+  <div class="safe-card" data-images='[
+    "https://cdn.balad.ir/crowd-images/all/original/0ca98488ba7449f39148ac24664ec685-ei_1663256864575.jpg",
+    "https://cdn.balad.ir/crowd-images/all/original/2Z9Yfa2qUbFMEp-719efe579bee4e2eb001362231225b67.jpg?x-img=v1/crop,x_0,y_1204,w_3000,h_1688/resize,h_562,w_1000/autorotate",
+    "https://www.alef.ir/files/post/lg/2019/01/169375.jpg"
+  ]'>
+    <h4>🏥 پایگاه امداد و نجات منطقه: </h4>
+    <h3>🚑 جمعیت هلال‌احمر – منطقه ۱۸</h3>
+    <p class="addr">📍 آدرس: تهران، منطقه ۱۸، بلوار معلم، نبش خیابان شهید رجایی (نزدیکی پایگاه‌های امداد و نجات جنوب غرب تهران)</p>
+
+    <div class="thumbs"></div>
+  </div>
+
+
+  <!-- نمونهٔ کارت دوم -->
+  <div class="safe-card" data-images='[
+    "https://cdn.balad.ir/crowd-images/all/original/59760462e7f54c7d88a1b77bf7d2a697-ei_1656576660305.jpg?x-img=v1/crop,x_0,y_1158,w_2992,h_1683/autorotate",
+    "https://media.tebna.ir/d/2023/08/22/3/71162.jpg?ts=1692702070000",
+    "https://static.neshanmap.ir/places/images/50e/440751_1115120--%D8%A7%DB%8C%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-18-%D8%A2%D8%AA%D8%B4-%D9%86%D8%B4%D8%A7%D9%86%DB%8C.jpeg"
+  ]'>
+    <h4>🏥 پایگاه امداد و نجات اطراف شما: </h4>
+    <h3>🚒 ایستگاه‌آتش‌نشانی منطقه ۱۸</h3>
+    <p class="addr">📍 آدرس: تهران، منطقه ۱۸، بلوار معلم، نبش خیابان شهید رجایی </p>
+
+    <div class="thumbs"></div>
+  </div>
+
+
+  <!-- نمونهٔ کارت دوم -->
+  <div class="safe-card" data-images='[
+    "https://ghiassihospital.com/wp-content/uploads/2025/02/4800143.gif",
+    "https://cdn.tabnak.ir/files/fa/news/1399/12/28/1329970_296.jpg",
+    "https://cdn.donya-e-eqtesad.com/thumbnail/yYlcN4NRswYL/QHn8O9nsSzT8qCU7RegsN6Pbb5v74eEtbKeSOh05RabMCBEppFHk6Ut7TZyzEhnm/%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86.jpg"
+  ]'>
+    <h4>🏥 پایگاه امداد و نجات اطراف شما: </h4>
+    <h3>🏢 بیمارستان تخصصی و فوق تخصصی غیاثی</h3>
+    <p class="addr">📍 آدرس: تهران – یافت‌آباد – شهرک ولیعصر – اتوبان آیت‌الله سعیدی، بعد از چهارراه یافت‌آباد، خیابان شهید بنایی</p>
+
+    <div class="thumbs"></div>
+  </div>
+</div>
+<!-- modal viewer (shared for all cards) -->
+<div id="safeModal" class="safe-modal" aria-hidden="true" role="dialog" aria-label="نمایش تصاویر مکان امن">
+  <div class="viewer" role="document">
+    <div class="img-wrap">
+      <img class="big" src="" alt="تصویر مکان امن">
+    </div>
+
+    <div class="controls" aria-hidden="false">
+      <button class="btn prevBtn" type="button" aria-label="تصویر قبلی">⟨ قبلی</button>
+      <div class="dots" role="tablist" aria-label="نشانگر تصاویر"></div>
+      <button class="btn nextBtn" type="button" aria-label="تصویر بعدی">بعدی ⟩</button>
+    </div>
+
+    <div style="width:100%; display:flex; justify-content:flex-end; gap:8px;">
+      <button class="btn closeBtn" type="button" aria-label="بستن">بستن ✕</button>
+    </div>
+  </div>
+</div>
+
+
+  <div id="commanders" class="section hidden">
+        <title>یاد فرماندهان شهید</title>
+        <style>
+
+
+          #commanders {
+            padding: 30px;
+            max-width: 900px;
+            margin: auto;
+          }
+
+          #contactUsh2 {
+            text-align: right;
+            margin-bottom: 20px;
+            color: #004d40;
+            font-size: 26px;
+          }
+
+          .search-bar {
+            margin: 20px auto;
+            max-width: 400px;
+            padding: 0 15px;
+          }
+
+          .search-bar input {
+            width: 100%;
+            padding: 10px 15px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+          }
+
+          .result-message {
+            text-align: right;
+            color: #b71c1c;
+            margin-bottom: 20px;
+            font-size: 14px;
+          }
+
+          .card {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            margin-bottom: 25px;
+            text-align: right;
+          }
+
+          .card img {
+            width: 180px;
+            height: auto;
+            border-radius: 10px;
+            margin: 15px 0;
+            text-align: right;
+          }
+
+          .commander-buttons button {
+            margin: 5px;
+            padding: 8px 12px;
+            font-size: 14px;
+            background: #00796b;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+          }
+
+          .commander-buttons button:hover {
+            background: #004d40;
+          }
+
+          @media screen and (max-width: 500px) {
+            .card img {
+              width: 100%;
+            }
+
+            .commander-buttons button {
+              width: 100%;
+              margin: 6px 0;
+            }
+          }
+        </style>
+        
+      </head>
+      <body>
+
+        <div id="commanders">
+          <h2>🏅فرماندهان شهید🏅</h2>
+          <h5>🤍🌿 به یاد شهدای جنگ ۱۲ روزه 🌿🤍</h5>
+          <!-- نوار جست‌وجو -->
+          <div class="search-bar">
+            <input type="text" id="commanderSearch" placeholder="🔍 جستجوی نام فرمانده شهید..." oninput="filterCommanders()">
+          </div>
+          <div id="commanderSearchResult" class="result-message"></div>
+
+          <!-- فرمانده ۱ -->
+          <div class="card" data-id="0">
+            <strong>شهید امیرعلی حاجی زاده</strong>
+            <p>فرمانده نیروی هوافضای سپاه</p>
+            <img src="https://s6.uupload.ir/files/حاجی_زاده_شهید_jlaf.jpg" alt="سرلشگر امیرعلی حاجی زاده" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 0)">صلوات (<span id="salavat-0">0</span>)</button>
+            <button onclick="increment('ziarat', 0)">زیارت عاشورا (<span id="ziarat-0">0</span>)</button>
+            <button onclick="increment('fateha', 0)">فاتحه (<span id="fateha-0">0</span>)</button>
+            <button onclick="increment('quran', 0)">صفحه قرآن (<span id="quran-0">0</span>)</button>
+            </div>
+          </div>
+
+          <!-- فرمانده ۲ -->
+          <div class="card" data-id="1">
+            <strong>شهید حسین سلامی</strong>
+            <p>فرمانده کل سپاه پاسداران</p>
+            <img src="https://s6.uupload.ir/files/شهید_سلامی_2_3d_thumb.jpg" alt="سرلشگر حسین سلامی" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 1)">صلوات (<span id="salavat-1">0</span>)</button>
+            <button onclick="increment('ziarat', 1)">زیارت عاشورا (<span id="ziarat-1">0</span>)</button>
+            <button onclick="increment('fateha', 1)">فاتحه (<span id="fateha-1">0</span>)</button>
+            <button onclick="increment('quran', 1)">صفحه قرآن (<span id="quran-1">0</span>)</button>
+            </div>
+          </div>
+
+          <!-- فرمانده ۳ -->
+          <div class="card" data-id="2">
+            <strong>شهید محمد باقری</strong>
+            <p>رئیس ستاد کل نیروهای مسلح</p>
+            <img src="https://s6.uupload.ir/files/شهید_باقری_--_r0qq_thumb.jpg" alt="سرلشکر محمد باقری" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 2)">صلوات (<span id="salavat-2">0</span>)</button>
+            <button onclick="increment('ziarat', 2)">زیارت عاشورا (<span id="ziarat-2">0</span>)</button>
+            <button onclick="increment('fateha', 2)">فاتحه (<span id="fateha-2">0</span>)</button>
+            <button onclick="increment('quran', 2)">صفحه قرآن (<span id="quran-2">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="3">
+            <strong>شهید احمد کاظمی</strong>
+            <p>فرمانده نیروی زمینی سپاه</p>
+            <img src="https://hawzah.net/Image/Mostabser/%D8%B4%D9%87%DB%8C%D8%AF%20%D8%A7%D8%AD%D9%85%D8%AF%20%DA%A9%D8%A7%D8%B8%D9%85%DB%8C4a4e00dea53b40b0b837d0807a053427.jpg" alt="شهید احمد کاظمی" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 3)">صلوات (<span id="salavat-3">0</span>)</button>
+            <button onclick="increment('ziarat', 3)">زیارت عاشورا (<span id="ziarat-3">0</span>)</button>
+            <button onclick="increment('fateha', 3)">فاتحه (<span id="fateha-3">0</span>)</button>
+            <button onclick="increment('quran', 3)">صفحه قرآن (<span id="quran-3">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="4">
+            <strong>شهید حسن تهرانی مقدم</strong>
+            <p>پدر صنعت موشکی ایران</p>
+            <img src="https://dl1.negarestock.ir/S/p/2023/12/03/1701596689EFDZQSR713398.jpg" alt="شهید حسن تهرانی مقدم" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 4)">صلوات (<span id="salavat-4">0</span>)</button>
+            <button onclick="increment('ziarat', 4)">زیارت عاشورا (<span id="ziarat-4">0</span>)</button>
+            <button onclick="increment('fateha', 4)">فاتحه (<span id="fateha-4">0</span>)</button>
+            <button onclick="increment('quran', 4)">صفحه قرآن (<span id="quran-4">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="5">
+            <strong>شهید محمد ابراهیم همت</strong>
+            <p>فرمانده لشکر ۲۷ محمد رسول‌الله</p>
+            <img src="https://dl1.negarestock.ir/S/p/2024/02/22/1708592572GVT8YQB312867.jpg" alt="شهید همت" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 5)">صلوات (<span id="salavat-5">0</span>)</button>
+            <button onclick="increment('ziarat', 5)">زیارت عاشورا (<span id="ziarat-5">0</span>)</button>
+            <button onclick="increment('fateha', 5)">فاتحه (<span id="fateha-5">0</span>)</button>
+            <button onclick="increment('quran', 5)">صفحه قرآن (<span id="quran-5">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="6">
+            <strong>شهید مهدی باکری</strong>
+            <p>فرمانده لشکر عاشورا</p>
+            <img src="https://snn.ir/files/fa/news/1397/12/25/thumb/thm_475_596426_282.jpg" alt="شهید مهدی باکری" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 6)">صلوات (<span id="salavat-6">0</span>)</button>
+            <button onclick="increment('ziarat', 6)">زیارت عاشورا (<span id="ziarat-6">0</span>)</button>
+            <button onclick="increment('fateha', 6)">فاتحه (<span id="fateha-6">0</span>)</button>
+            <button onclick="increment('quran', 6)">صفحه قرآن (<span id="quran-6">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="7">
+            <strong>شهید عباس بابایی</strong>
+            <p>خلبان نیروی هوایی ارتش</p>
+            <img src="https://setare.com/files/1404/05/16/3072973_166.jpg" alt="شهید عباس بابایی" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 7)">صلوات (<span id="salavat-7">0</span>)</button>
+            <button onclick="increment('ziarat', 7)">زیارت عاشورا (<span id="ziarat-7">0</span>)</button>
+            <button onclick="increment('fateha', 7)">فاتحه (<span id="fateha-7">0</span>)</button>
+            <button onclick="increment('quran', 7)">صفحه قرآن (<span id="quran-7">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="8">
+            <strong>شهید صیاد شیرازی</strong>
+            <p>فرمانده نیروی زمینی ارتش</p>
+            <img src="https://media.mehrnews.com/d/2021/04/10/4/3737897.jpg" alt="شهید صیاد شیرازی" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 8)">صلوات (<span id="salavat-8">0</span>)</button>
+            <button onclick="increment('ziarat', 8)">زیارت عاشورا (<span id="ziarat-8">0</span>)</button>
+            <button onclick="increment('fateha', 8)">فاتحه (<span id="fateha-8">0</span>)</button>
+            <button onclick="increment('quran', 8)">صفحه قرآن (<span id="quran-8">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="9">
+            <strong>شهید قاسم سلیمانی</strong>
+            <p>فرمانده نیروی قدس سپاه</p>
+            <img src="https://iusnews.ir/images/news/456218/thumbs/456218.jpg" alt="شهید قاسم سلیمانی" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 9)">صلوات (<span id="salavat-9">0</span>)</button>
+            <button onclick="increment('ziarat', 9)">زیارت عاشورا (<span id="ziarat-9">0</span>)</button>
+            <button onclick="increment('fateha', 9)">فاتحه (<span id="fateha-9">0</span>)</button>
+            <button onclick="increment('quran', 9)">صفحه قرآن (<span id="quran-9">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="10">
+            <strong>شهید ابومهدی المهندس</strong>
+            <p>نایب فرمانده حشد الشعبی</p>
+            <img src="https://defapress.ir/files/fa/news/1403/10/14/2761554_916.jpg" alt="شهید ابومهدی" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 10)">صلوات (<span id="salavat-10">0</span>)</button>
+            <button onclick="increment('ziarat', 10)">زیارت عاشورا (<span id="ziarat-10">0</span>)</button>
+            <button onclick="increment('fateha', 10)">فاتحه (<span id="fateha-10">0</span>)</button>
+            <button onclick="increment('quran', 10)">صفحه قرآن (<span id="quran-10">0</span>)</button>
+            </div>
+          </div>
+
+
+          <div class="card" data-id="11">
+            <strong>شهید ابراهیم هادی</strong>
+            <p>ورزشکار و رزمنده مشهور دفاع مقدس</p>
+            <img src="https://shahadat-talab.ir/wp-content/uploads/2023/09/Ebrahim-hadi-5-e1694525915459.jpg" alt="شهید ابراهیم هادی" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 11)">صلوات (<span id="salavat-11">0</span>)</button>
+            <button onclick="increment('ziarat', 11)">زیارت عاشورا (<span id="ziarat-11">0</span>)</button>
+            <button onclick="increment('fateha', 11)">فاتحه (<span id="fateha-11">0</span>)</button>
+            <button onclick="increment('quran', 11)">صفحه قرآن (<span id="quran-11">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="12">
+            <strong>شهید محسن حججی</strong>
+            <p>مدافع حرم - لشکر زرهی نجف اشرف</p>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU6whdzFmZpR9m3PooN91D-C2ePKSNGOih5w&s" alt="شهید محسن حججی" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 12)">صلوات (<span id="salavat-12">0</span>)</button>
+            <button onclick="increment('ziarat', 12)">زیارت عاشورا (<span id="ziarat-12">0</span>)</button>
+            <button onclick="increment('fateha', 12)">فاتحه (<span id="fateha-12">0</span>)</button>
+            <button onclick="increment('quran', 12)">صفحه قرآن (<span id="quran-12">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="13">
+            <strong>شهید مصطفی صدرزاده</strong>
+            <p>فرمانده گردان عمار - مدافع حرم</p>
+            <img src="https://www.golzar.info/wp-content/uploads/2025/07/344631_774.jpg" alt="شهید مصطفی صدرزاده" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 13)">صلوات (<span id="salavat-13">0</span>)</button>
+            <button onclick="increment('ziarat', 13)">زیارت عاشورا (<span id="ziarat-13">0</span>)</button>
+            <button onclick="increment('fateha', 13)">فاتحه (<span id="fateha-13">0</span>)</button>
+            <button onclick="increment('quran', 13)">صفحه قرآن (<span id="quran-13">0</span>)</button>
+            </div>
+          </div>
+
+
+          <div class="card" data-id="14">
+            <strong>شهید محمد اتابه</strong>
+            <p>مدافع حرم - سپاه قدس</p>
+            <img src="https://dl1.negarestock.ir/S/p/2025/9/8/1757311692_34998_shahid%20abbas%20aloee-1404.6.16-NegareStock.ir%20(2).jpg" alt="شهید محمد اتابه" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 14)">صلوات (<span id="salavat-14">0</span>)</button>
+            <button onclick="increment('ziarat', 14)">زیارت عاشورا (<span id="ziarat-14">0</span>)</button>
+            <button onclick="increment('fateha', 14)">فاتحه (<span id="fateha-14">0</span>)</button>
+            <button onclick="increment('quran', 14)">صفحه قرآن (<span id="quran-14">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="15">
+            <strong>شهید عماد مغنیه</strong>
+            <p>فرمانده نظامی حزب‌الله لبنان</p>
+            <img src="https://www.boreshha.ir/wp-content/uploads/2018/04/%D8%B4%D9%87%DB%8C%D8%AF-%D8%B9%D9%85%D8%A7%D8%AF-%D9%85%D8%BA%D9%86%DB%8C%D9%874.jpg" alt="شهید عماد مغنیه" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 15)">صلوات (<span id="salavat-15">0</span>)</button>
+            <button onclick="increment('ziarat', 15)">زیارت عاشورا (<span id="ziarat-15">0</span>)</button>
+            <button onclick="increment('fateha', 15)">فاتحه (<span id="fateha-15">0</span>)</button>
+            <button onclick="increment('quran', 15)">صفحه قرآن (<span id="quran-15">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="16">
+            <strong>سید حسن نصرالله</strong>
+            <p>دبیرکل حزب‌الله لبنان</p>
+            <img src="https://dl1.negarestock.ir/S/p/2024/9/29/1727633937_30722_hasan%20nasrolah-1403.7.8-NegareStock.ir%20(1).jpg" alt="سید حسن نصرالله" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 16)">صلوات (<span id="salavat-16">0</span>)</button>
+            <button onclick="increment('ziarat', 16)">زیارت عاشورا (<span id="ziarat-16">0</span>)</button>
+            <button onclick="increment('fateha', 16)">فاتحه (<span id="fateha-16">0</span>)</button>
+            <button onclick="increment('quran', 16)">صفحه قرآن (<span id="quran-16">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="17">
+            <strong>شهید سید ابراهیم رئیسی</strong>
+            <p>رئیس جمهور شهید جمهوری اسلامی</p>
+            <img src="https://gzn.motahari.ac.ir/images/gzn/fa/page/editor/2024/665c1bbda2794-1624175167-01613070.jpg" alt="شهید رئیسی" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 17)">صلوات (<span id="salavat-17">0</span>)</button>
+            <button onclick="increment('ziarat', 17)">زیارت عاشورا (<span id="ziarat-17">0</span>)</button>
+            <button onclick="increment('fateha', 17)">فاتحه (<span id="fateha-17">0</span>)</button>
+            <button onclick="increment('quran', 17)">صفحه قرآن (<span id="quran-17">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="18">
+            <strong>شهید حسین امیرعبداللهیان</strong>
+            <p>وزیر امور خارجه شهید جمهوری اسلامی</p>
+            <img src="https://cdn.armanmeli.ir/thumbnail/3p1AoEcudeiV/S6Hsh8dSr2z7Oz9zGla1YvHrg-LW4xM-HR8NLGoT6SF27gvge54c70s_uzPBlgh1YzKW8nJt0EhFqqqm95MB2RMIuxK3pFBI/%D8%A7%D9%85%DB%8C%D8%B1%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%DB%8C%D8%A7%D9%86.jpg" alt="شهید امیرعبداللهیان" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 18)">صلوات (<span id="salavat-18">0</span>)</button>
+            <button onclick="increment('ziarat', 18)">زیارت عاشورا (<span id="ziarat-18">0</span>)</button>
+            <button onclick="increment('fateha', 18)">فاتحه (<span id="fateha-18">0</span>)</button>
+            <button onclick="increment('quran', 18)">صفحه قرآن (<span id="quran-18">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="19">
+            <strong>شهید حسین همدانی</strong>
+            <p>فرمانده مدافع حرم در سوریه</p>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b3/Sardar_Hossein_Hamedani_%282%29.jpg" alt="شهید حسین همدانی" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 19)">صلوات (<span id="salavat-19">0</span>)</button>
+            <button onclick="increment('ziarat', 19)">زیارت عاشورا (<span id="ziarat-19">0</span>)</button>
+            <button onclick="increment('fateha', 19)">فاتحه (<span id="fateha-19">0</span>)</button>
+            <button onclick="increment('quran', 19)">صفحه قرآن (<span id="quran-19">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="20">
+            <strong>شهید مصطفی چمران</strong>
+            <p>وزیر دفاع، دانشمند و فرمانده جنگ‌های نامنظم</p>
+            <img src="https://ai14q.ir/images/shahid-chamran57.jpg" alt="شهید مصطفی چمران" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 20)">صلوات (<span id="salavat-20">0</span>)</button>
+            <button onclick="increment('ziarat', 20)">زیارت عاشورا (<span id="ziarat-20">0</span>)</button>
+            <button onclick="increment('fateha', 20)">فاتحه (<span id="fateha-20">0</span>)</button>
+            <button onclick="increment('quran', 20)">صفحه قرآن (<span id="quran-20">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="21">
+            <strong>شهید سید مرتضی آوینی</strong>
+            <p>مستندساز و راوی دفاع مقدس</p>
+            <img src="https://dl1.negarestock.ir/S/p/2024/05/07/1715105040GDQLECW915393.jpg" alt="شهید سید مرتضی آوینی" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 21)">صلوات (<span id="salavat-21">0</span>)</button>
+            <button onclick="increment('ziarat', 21)">زیارت عاشورا (<span id="ziarat-21">0</span>)</button>
+            <button onclick="increment('fateha', 21)">فاتحه (<span id="fateha-21">0</span>)</button>
+            <button onclick="increment('quran', 21)">صفحه قرآن (<span id="quran-21">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="22">
+            <strong>شهید نادر مهدوی</strong>
+            <p>فرمانده شجاع نیروی دریایی سپاه در نبرد با آمریکا</p>
+            <img src="hhttps://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS60BRN4v6WxY-isApppkFS_7FI_BI3eHyUyg&s" alt="شهید نادر مهدوی" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 22)">صلوات (<span id="salavat-22">0</span>)</button>
+            <button onclick="increment('ziarat', 22)">زیارت عاشورا (<span id="ziarat-22">0</span>)</button>
+            <button onclick="increment('fateha', 22)">فاتحه (<span id="fateha-22">0</span>)</button>
+            <button onclick="increment('quran', 22)">صفحه قرآن (<span id="quran-22">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="23">
+            <strong>شهید عبدالرسول زرین</strong>
+            <p>تک‌تیرانداز برجسته دفاع مقدس با رکورد جهانی</p>
+            <img src="https://rahyafteha.ir/wp-content/uploads/2016/04/152392_125.jpg" alt="شهید عبدالرسول زرین" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 23)">صلوات (<span id="salavat-23">0</span>)</button>
+            <button onclick="increment('ziarat', 23)">زیارت عاشورا (<span id="ziarat-23">0</span>)</button>
+            <button onclick="increment('fateha', 23)">فاتحه (<span id="fateha-23">0</span>)</button>
+            <button onclick="increment('quran', 23)">صفحه قرآن (<span id="quran-23">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="24">
+            <strong>شهید محمد جهان‌آرا</strong>
+            <p>فرمانده سپاه خرمشهر و قهرمان مقاومت</p>
+            <img src="https://media.wikifeqh.ir/file/wikifeqh/400_jahanara-mohammad.jpg" alt="شهید محمد جهان‌آرا" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 24)">صلوات (<span id="salavat-24">0</span>)</button>
+            <button onclick="increment('ziarat', 24)">زیارت عاشورا (<span id="ziarat-24">0</span>)</button>
+            <button onclick="increment('fateha', 24)">فاتحه (<span id="fateha-24">0</span>)</button>
+            <button onclick="increment('quran', 24)">صفحه قرآن (<span id="quran-24">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="25">
+            <strong>شهید محمد زمانی</strong>
+            <p>از شهدای تفحص پیکر شهدا در مناطق عملیاتی جنوب</p>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0ywdFPEelRMZmDDmHCqGi6AidvgH7fNNOZTCMC5ESkt-VPRPq8rxepixJzSu2j0QIIt4&usqp=CAU" alt="شهید محمد زمانی" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 25)">صلوات (<span id="salavat-25">0</span>)</button>
+            <button onclick="increment('ziarat', 25)">زیارت عاشورا (<span id="ziarat-25">0</span>)</button>
+            <button onclick="increment('fateha', 25)">فاتحه (<span id="fateha-25">0</span>)</button>
+            <button onclick="increment('quran', 25)">صفحه قرآن (<span id="quran-25">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="26">
+            <strong>شهید ابوالفضل راه چمنی</strong>
+            <p>شهید مدافع حرم، معروف به شهید لبخند</p>
+            <img src="https://s7.picofile.com/file/8246500976/%D8%B1%D8%A7%D9%87_%DA%86%D9%85%D9%86%DB%8C_2.jpg" alt="شهید ابوالفضل راه چمنی" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 26)">صلوات (<span id="salavat-26">0</span>)</button>
+            <button onclick="increment('ziarat', 26)">زیارت عاشورا (<span id="ziarat-26">0</span>)</button>
+            <button onclick="increment('fateha', 26)">فاتحه (<span id="fateha-26">0</span>)</button>
+            <button onclick="increment('quran', 26)">صفحه قرآن (<span id="quran-26">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="27">
+            <strong>شهید مهدی زین‌الدین</strong>
+            <p>فرمانده لشکر ۱۷ علی‌بن‌ابی‌طالب</p>
+            <img src="https://www.gooyeh-qom.com/wp-content/uploads/2022/11/%DA%AF%D8%B0%D8%B1%DB%8C-%D8%A8%D8%B1-%D8%AE%D8%A7%D8%B7%D8%B1%D8%A7%D8%AA-%D8%B4%D9%87%DB%8C%D8%AF-%D9%85%D9%87%D8%AF%DB%8C-%D8%B2%DB%8C%D9%86-%D8%A7%D9%84%D8%AF%DB%8C%D9%86-e1668667604751.jpg" alt="شهید مهدی زین‌الدین" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 27)">صلوات (<span id="salavat-27">0</span>)</button>
+            <button onclick="increment('ziarat', 27)">زیارت عاشورا (<span id="ziarat-27">0</span>)</button>
+            <button onclick="increment('fateha', 27)">فاتحه (<span id="fateha-27">0</span>)</button>
+            <button onclick="increment('quran', 27)">صفحه قرآن (<span id="quran-27">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="28">
+            <strong>شهید یونس زنگی‌آبادی</strong>
+            <p>فرمانده دلیر دفاع مقدس</p>
+            <img src="https://www.asr-entezar.ir/wp-content/uploads/2014/11/21.jpg" alt="شهید یونس زنگی‌آبادی" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 28)">صلوات (<span id="salavat-28">0</span>)</button>
+            <button onclick="increment('ziarat', 28)">زیارت عاشورا (<span id="ziarat-28">0</span>)</button>
+            <button onclick="increment('fateha', 28)">فاتحه (<span id="fateha-28">0</span>)</button>
+            <button onclick="increment('quran', 28)">صفحه قرآن (<span id="quran-28">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="29">
+            <strong>شهید ابوالفضل سرلک</strong>
+            <p>مدافع حرم اهل بیت</p>
+            <img src="https://www.golzar.info/wp-content/uploads/2025/07/1715420495RXJXZ41220593.jpg" alt="شهید سرلک" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 29)">صلوات (<span id="salavat-29">0</span>)</button>
+            <button onclick="increment('ziarat', 29)">زیارت عاشورا (<span id="ziarat-29">0</span>)</button>
+            <button onclick="increment('fateha', 29)">فاتحه (<span id="fateha-29">0</span>)</button>
+            <button onclick="increment('quran', 29)">صفحه قرآن (<span id="quran-29">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="30">
+            <strong>شهید محمد طاها اقدامی</strong>
+            <p>شهید کودک مدافع حرم</p>
+            <img src="https://cdn.yjc.ir/files/fa/news/1402/8/2/18455945_477.jpg" alt="شهید محمد طاها اقدامی" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 30)">صلوات (<span id="salavat-30">0</span>)</button>
+            <button onclick="increment('ziarat', 30)">زیارت عاشورا (<span id="ziarat-30">0</span>)</button>
+            <button onclick="increment('fateha', 30)">فاتحه (<span id="fateha-30">0</span>)</button>
+            <button onclick="increment('quran', 30)">صفحه قرآن (<span id="quran-30">0</span>)</button>
+            </div>
+          </div>
+
+          <!-- فرمانده 31 -->
+          <div class="card" data-id="31">
+            <strong>شهید سید جواد ذوالنور</strong>
+            <p>مدافع حرم و از شهدای برجسته مقاومت</p>
+            <img src="https://www.golzar.info/wp-content/uploads/2025/06/photo_2020-05-06_18-01-22.jpg" alt="شهید سید جواد ذوالنور" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 31)">صلوات (<span id="salavat-31">0</span>)</button>
+            <button onclick="increment('ziarat', 31)">زیارت عاشورا (<span id="ziarat-31">0</span>)</button>
+            <button onclick="increment('fateha', 31)">فاتحه (<span id="fateha-31">0</span>)</button>
+            <button onclick="increment('quran', 31)">صفحه قرآن (<span id="quran-31">0</span>)</button>
+            </div>
+          </div>
+
+
+          <!-- شهید 32 -->
+          <div class="card" data-id="32">
+            <strong>شهید سید مجتبی هاشمی</strong>
+            <p>مدافع حرم</p>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi6m4oMvs5CTyz8l2hlYflUOuswLPWce9_3w&s" alt="شهید سید مجتبی هاشمی" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 32)">صلوات (<span id="salavat-32">0</span>)</button>
+            <button onclick="increment('ziarat', 32)">زیارت عاشورا (<span id="ziarat-32">0</span>)</button>
+            <button onclick="increment('fateha', 32)">فاتحه (<span id="fateha-32">0</span>)</button>
+            <button onclick="increment('quran', 32)">صفحه قرآن (<span id="quran-32">0</span>)</button>
+            </div>
+          </div>
+
+          <!-- شهید 33 -->
+          <div class="card" data-id="33">
+            <strong>شهید علی محمدی</strong>
+            <p>مدافع حرم</p>
+            <img src="https://media.qudsonline.ir/d/2024/01/15/4/1301996.jpg?ts=1705295764000" alt="شهید علی محمدی" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 33)">صلوات (<span id="salavat-33">0</span>)</button>
+            <button onclick="increment('ziarat', 33)">زیارت عاشورا (<span id="ziarat-33">0</span>)</button>
+            <button onclick="increment('fateha', 33)">فاتحه (<span id="fateha-33">0</span>)</button>
+            <button onclick="increment('quran', 33)">صفحه قرآن (<span id="quran-33">0</span>)</button>
+            </div>
+          </div>
+
+          <!-- شهید 34 -->
+          <div class="card" data-id="34">
+            <strong>شهید حسن بابایی</strong>
+            <p>مدافع حرم</p>
+            <img src="https://www.golzar.info/wp-content/uploads/2017/05/6203093.jpg" alt="شهید حسن بابایی" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 34)">صلوات (<span id="salavat-34">0</span>)</button>
+            <button onclick="increment('ziarat', 34)">زیارت عاشورا (<span id="ziarat-34">0</span>)</button>
+            <button onclick="increment('fateha', 34)">فاتحه (<span id="fateha-34">0</span>)</button>
+            <button onclick="increment('quran', 34)">صفحه قرآن (<span id="quran-34">0</span>)</button>
+            </div>
+          </div>
+
+          <!-- شهید 35 -->
+          <div class="card" data-id="35">
+            <strong>شهید رضا کیانی</strong>
+            <p>مدافع حرم</p>
+            <img src="https://media.imna.ir/d/2024/07/24/4/2059698.jpg?ts=1721817385000" alt="شهید رضا کیانی" />
+            <div class="commander-buttons">
+            <button onclick="increment('salavat', 35)">صلوات (<span id="salavat-35">0</span>)</button>
+            <button onclick="increment('ziarat', 35)">زیارت عاشورا (<span id="ziarat-35">0</span>)</button>
+            <button onclick="increment('fateha', 35)">فاتحه (<span id="fateha-35">0</span>)</button>
+            <button onclick="increment('quran', 35)">صفحه قرآن (<span id="quran-35">0</span>)</button>
+            </div>
+          </div>
+
+
+
+        </div>
+      <script>
+          const categories = ["salavat", "ziarat", "fateha", "quran"];
+          const totalCommanders = 3;
+
+          // بارگذاری مقادیر ذخیره شده
+          window.onload = () => {
+            for (let i = 0; i < totalCommanders; i++) {
+              categories.forEach(cat => {
+                const key = `${cat}-${i}`;
+                const count = localStorage.getItem(key) || 0;
+                const span = document.getElementById(key);
+                if (span) span.textContent = count;
+              });
+            }
+          };
+
+          // افزایش و ذخیره شمارش
+          function increment(category, id) {
+            const key = `${category}-${id}`;
+            let count = localStorage.getItem(key) || 0;
+            count = parseInt(count) + 1;
+            localStorage.setItem(key, count);
+            document.getElementById(key).textContent = count;
+          }
+        </script>
+        
+        <script>
+          function filterCommanders() {
+            const input = document.getElementById("commanderSearch").value.trim();
+            const cards = document.querySelectorAll("#commanders .card");
+            const resultBox = document.getElementById("commanderSearchResult");
+            let matchCount = 0;
+
+            if (input === "") {
+              cards.forEach(card => card.style.display = "block");
+              resultBox.innerHTML = "";
+              return;
+            }
+
+            cards.forEach(card => {
+              const name = card.querySelector("strong").textContent;
+              if (name.includes(input)) {
+                card.style.display = "block";
+                matchCount++;
+              } else {
+                card.style.display = "none";
+              }
+            });
+
+            if (matchCount === 0) {
+              resultBox.innerHTML = "❗ فرمانده شهیدی با این نام یافت نشد. لطفاً دوباره امتحان فرمایید.";
+            } else {
+              resultBox.innerHTML = "";
+            }
+          }
+        </script>
+  </div>
+
+    <div id="mosqueList" class="section hidden">
+    <h2>🕌 مساجد محله تهرانسر / منطقه ۱۸ 🏘️</h2>
+
+    <div class="search-bar">
+        <input type="text" id="mosqueSearch" placeholder="🔍 جستجوی نام مسجد..." oninput="filterMosques()">
+    </div>
+    <div id="mosqueSearchResult" class="result-message"></div>
+    <!-- مسجد ۱ -->
+    <div class="card" data-name="مسجد سیدالشهداء">
+        <strong>🕌 مسجد سیدالشهداء</strong>
+        <p>📍تهران، منطقه ۱۸، شادآباد، خیابان شهید رجایی، نزدیک میدان شادآباد</p>
+        <img src="https://static.neshanmap.ir/places/images/3f3/1169744_4484508--%D9%85%D8%B3%D8%AC%D8%AF-%D8%B3%DB%8C%D8%AF%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-(%D8%B9).jpeg" alt="مسجد جامع رسول اکرم" />
+
+        <div class="mosque-info">
+        <strong>🛡️ پایگاه بسیج:</strong> پایگاه سیدالشهداء<br>
+        <strong>📘 فعالیت‌ها:</strong> کلاس قرآن، جلسات فرهنگی، یادواره شهدا
+        </div>
+
+        <div class="mosque-buttons">
+        <button onclick="showActivities('اردو فرهنگی، یادواره شهدا، کلاس آموزشی')">🎯 فعالیت‌ها</button>
+        <button onclick="showBase('پایگاه سیدالشهداء')">🪖 پایگاه بسیج</button>
+        </div>
+    </div>
+
+    <!-- مسجد ۲ -->
+    <div class="card" data-name="مسجد موسی بن جعفر (ع)">
+        <strong>🕌 مسجد موسی بن جعفر (ع)</strong>
+        <p>📍 تهران، منطقه ۱۸، یافت‌آباد، خیابان امام خمینی، کوچه مسجد موسی بن جعفر</p>
+        <!-- عکس فرضی / پیشفرض چون عکس دقیق پیدا نشده -->
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSln25wOsizGH31854QaAtds7PT6T8ZSpw2fA&s" alt="مسجد فاطمه زهرا" />
+
+        <div class="mosque-info">
+        <strong>🛡️ پایگاه بسیج:</strong> پایگاه مقاومت موسی بن جعفر<br>
+        <strong>📘 فعالیت‌ها:</strong> کلاس زنان، آموزش فرهنگی، مراسم مذهبی محلی
+        </div>
+
+        <div class="mosque-buttons">
+        <button onclick="showActivities('کلاس قرآن، جلسات فرهنگی، یادواره شهدا')">🎯 فعالیت‌ها</button>
+        <button onclick="showBase('پایگاه مقاومت موسی بن جعفر')">🪖 پایگاه بسیج</button>
+        </div>
+    </div>
+
+    <!-- مسجد ۳ -->
+    <div class="card" data-name="مسجد زین العابدین (ع)">
+        <strong>🕌 مسجد زین العابدین (ع)</strong>
+        <p>📍تهران، منطقه ۱۸، سه‌راه باقرشهر، خیابان شهید کریمی</p>
+        <img src="https://static.neshanmap.ir/places/images/2ca/780260_2712682_Thumbnail.jpeg" alt="مسجد الجواد" />
+
+        <div class="mosque-info">
+        <strong>🛡️ پایگاه بسیج:</strong> پایگاه زین‌العابدین<br>
+        <strong>📘 فعالیت‌ها:</strong> هیئت مذهبی، سخنرانی، دوره‌های آموزشی
+        </div>
+
+        <div class="mosque-buttons">
+        <button onclick="showActivities('کلاس زنان، آموزش فرهنگی، مراسم مذهبی محلی')">🎯 فعالیت‌ها</button>
+        <button onclick="showBase('پایگاه زین‌العابدین')">🪖 پایگاه بسیج</button>
+        </div>
+    </div>
+
+    <!-- مسجد ۴ -->
+    <div class="card" data-name="مسجد قائم (عج) – شهرک ولیعصر">
+        <strong>🕌 مسجد قائم (عج) – شهرک ولیعصر</strong>
+        <p>📍 تهران، منطقه ۱۸، شهرک ولیعصر (عج)، خیابان شهید سادات‌اخوی، نرسیده به میدان معلم</p>
+        <img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fneshan.org%2Fmaps%2Fplaces%2Fefafbaff37db0fffd57b3ec62a7c492d&psig=AOvVaw3MF3pSVJrR8W-937rsjJqz&ust=1764921994269000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCNjCqvm8o5EDFQAAAAAdAAAAABAe" alt="مسجد امام مهدی" />
+
+        <div class="mosque-info">
+        <strong>🛡️ پایگاه بسیج:</strong> پایگاه قائم<br>
+        <strong>📘 فعالیت‌ها:</strong> اردو فرهنگی، یادواره شهدا، کلاس آموزشی
+        </div>
+
+        <div class="mosque-buttons">
+        <button onclick="showActivities('کلاس زنان، آموزش فرهنگی، مراسم مذهبی محلی')">🎯 فعالیت‌ها</button>
+        <button onclick="showBase('پایگاه قائم')">🪖 پایگاه بسیج</button>
+        </div>
+    </div>
+
+    <!-- مسجد ۵ -->
+    <div class="card" data-name="مسجد امام حسن مجتبی (ع)">
+        <strong>🕌 مسجد امام حسن مجتبی (ع)</strong>
+        <p>📍تهران، منطقه ۱۸، شهرک ولیعصر، خیابان شهید نعمتی، کوچه مسجد</p>
+        <img src="https://static.neshanmap.ir/places/images/387/720316_2437377--%D9%85%D8%B3%D8%AC%D8%AF-%D8%A7%D9%85%D8%A7%D9%85-%D8%AD%D8%B3%D9%86-%D9%85%D8%AC%D8%AA%D8%A8%DB%8C.jpeg" alt="مسجد امام خمینی" />
+
+        <div class="mosque-info">
+        <strong>🛡️ پایگاه بسیج:</strong> پایگاه امام حسن مجتبی<br>
+        <strong>📘 فعالیت‌ها:</strong> سخنرانی، دوره اندیشه بسیجی، نماز جماعت
+        </div>
+
+        <div class="mosque-buttons">
+        <button onclick="showActivities('اردو فرهنگی، یادواره شهدا، کلاس آموزشی')">🎯 فعالیت‌ها</button>
+        <button onclick="showBase('پایگاه امام حسن مجتبی')">🪖 پایگاه بسیج</button>
+        </div>
+    </div>
+
+    <!-- مسجد ۶ -->
+    <div class="card" data-name="مسجد بقیه‌الله">
+        <strong>🕌 مسجد بقیه‌الله</strong>
+        <p>📍تهران، منطقه ۱۸، خیابان رباط‌کریم، نزدیک میدان بهاران</p>
+        <img src="https://static.neshanmap.ir/places/images/8b4/1859667_7848333--%D9%85%D8%B3%D8%AC%D8%AF-%D8%AD%D8%B6%D8%B1%D8%AA-%D8%A8%D9%82%DB%8C%D9%87-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D8%B9%D8%B8%D9%85-%D8%B9%D9%84%DB%8C%D9%87-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85.jpeg" alt="مسجد صاحب الزمان" />
+
+        <div class="mosque-info">
+        <strong>🛡️ پایگاه بسیج:</strong> پایگاه صاحب الزمان<br>
+        <strong>📘 فعالیت‌ها:</strong> دوره‌های قرآنی، مراسم اعتکاف، جلسات فرهنگی
+        </div>
+
+        <div class="mosque-buttons">
+        <button onclick="showActivities('سخنرانی، دوره اندیشه بسیجی، نماز جماعت')">🎯 فعالیت‌ها</button>
+        <button onclick="showBase('پایگاه صاحب الزمان')">🪖 پایگاه بسیج</button>
+        </div>
+    </div>
+    <!-- نمونه مسجدها -->
+    <!-- مسجد ۱ -->
+    <div class="card" data-name="مسجد جامع رسول اکرم">
+        <strong>🕌 مسجد جامع رسول اکرم</strong>
+        <p>📍بلوار شاهد،خیابان دستغیب،خیابان کمندی تهرانسر غربی</p>
+        <img src="https://static.neshanmap.ir/places/images/4c4/145046_322767--%D9%85%D8%B3%D8%AC%D8%AF-%D8%AC%D8%A7%D9%85%D8%B9-%D8%AD%D8%B6%D8%B1%D8%AA-%D8%B1%D8%B3%D9%88%D9%84-%D8%A7%DA%A9%D8%B1%D9%85-(%D8%B5)-%D8%AA%D9%87%D8%B1%D8%A7%D9%86%D8%B3%D8%B1.jpeg" alt="مسجد جامع رسول اکرم" />
+
+        <div class="mosque-info">
+        <strong>🛡️ پایگاه بسیج:</strong> پایگاه فرهنگی فجر<br>
+        <strong>📘 فعالیت‌ها:</strong> کلاس قرآن، جلسات فرهنگی، یادواره شهدا
+        </div>
+
+        <div class="mosque-buttons">
+        <button onclick="showActivities('اردو فرهنگی، یادواره شهدا، کلاس آموزشی')">🎯 فعالیت‌ها</button>
+        <button onclick="showBase('پایگاه فرهنگی فجر')">🪖 پایگاه بسیج</button>
+        </div>
+    </div>
+
+    <!-- مسجد ۲ -->
+    <div class="card" data-name="مسجد شهرک فاطمه زهرا">
+        <strong>🕌 مسجد شهرک فاطمه زهرا (ع)</strong>
+        <p>📍  تهران، بزرگراه متوسلیان (فتح)، نیایش، صداقت، مسجد فاطمه الزهرا س (محله‌ی تهرانسر شرقی) شهرک فاطمه‌الزهرا، منطقه ۲۱</p>
+        <!-- عکس فرضی / پیشفرض چون عکس دقیق پیدا نشده -->
+        <img src="https://static.neshanmap.ir/places/images/aa9/757616_2609307--%D9%85%D8%B3%D8%AC%D8%AF-%D9%81%D8%A7%D8%B7%D9%85%DB%8C%D9%87.jpeg" alt="مسجد فاطمه زهرا" />
+
+        <div class="mosque-info">
+        <strong>🛡️ پایگاه بسیج:</strong> پایگاه فاطمیون<br>
+        <strong>📘 فعالیت‌ها:</strong> کلاس زنان، آموزش فرهنگی، مراسم مذهبی محلی
+        </div>
+
+        <div class="mosque-buttons">
+        <button onclick="showActivities('کلاس قرآن، جلسات فرهنگی، یادواره شهدا')">🎯 فعالیت‌ها</button>
+        <button onclick="showBase('پایگاه فاطمیون')">🪖 پایگاه بسیج</button>
+        </div>
+    </div>
+
+    <!-- مسجد ۳ -->
+    <div class="card" data-name="مسجد الجواد">
+        <strong>🕌 مسجد الجواد (ع)</strong>
+        <p>📍 بزرگراه فتح، منطقه ۲۱</p>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQluLlvwckBo5wEgqW3SK2Rpa0drNuaJJkWcLqQb04UraeqjZEsfrvmalydHbELVSDevx8&usqp=CAU" alt="مسجد الجواد" />
+
+        <div class="mosque-info">
+        <strong>🛡️ پایگاه بسیج:</strong> (ع) پایگاه امام الجواد<br>
+        <strong>📘 فعالیت‌ها:</strong> هیئت مذهبی، سخنرانی، دوره‌های آموزشی
+        </div>
+
+        <div class="mosque-buttons">
+        <button onclick="showActivities('کلاس زنان، آموزش فرهنگی، مراسم مذهبی محلی')">🎯 فعالیت‌ها</button>
+        <button onclick="showBase('پایگاه امام جواد ')">🪖 پایگاه بسیج</button>
+        </div>
+    </div>
+
+    <!-- مسجد ۴ -->
+    <div class="card" data-name="مسجد امام مهدی (عج)">
+        <strong>🕌 مسجد امام مهدی (عج)</strong>
+        <p>📍 تهران، بلوار یاس، نفت جنوبی، بین میدان نفت و پنجاه و سوم (محله‌ی تهرانسر شرقی)</p>
+        <img src="https://static.neshanmap.ir/places/images/952/2381848_10589355_Thumbnail.jpeg" alt="مسجد امام مهدی" />
+
+        <div class="mosque-info">
+        <strong>🛡️ پایگاه بسیج:</strong> پایگاه شهید سهیلی<br>
+        <strong>📘 فعالیت‌ها:</strong> اردو فرهنگی، یادواره شهدا، کلاس آموزشی
+        </div>
+
+        <div class="mosque-buttons">
+        <button onclick="showActivities('کلاس زنان، آموزش فرهنگی، مراسم مذهبی محلی')">🎯 فعالیت‌ها</button>
+        <button onclick="showBase('پایگاه شهید سهیلی')">🪖 پایگاه بسیج</button>
+        </div>
+    </div>
+
+    <!-- مسجد ۵ -->
+    <div class="card" data-name="مسجد امام خمینی">
+        <strong>🕌 مسجد امام خمینی (ره)</strong>
+        <p>📍تهرانسر بلوار یاس روبروی مسکن ویژه شهرک هواپیمایی منطقه ۲۱</p>
+        <img src="https://cdn.balad.ir/poi-images/full/v/161622.jpg" alt="مسجد امام خمینی" />
+
+        <div class="mosque-info">
+        <strong>🛡️ پایگاه بسیج:</strong> (ره) پایگاه امام خمینی<br>
+        <strong>📘 فعالیت‌ها:</strong> سخنرانی، دوره اندیشه بسیجی، نماز جماعت
+        </div>
+
+        <div class="mosque-buttons">
+        <button onclick="showActivities('اردو فرهنگی، یادواره شهدا، کلاس آموزشی')">🎯 فعالیت‌ها</button>
+        <button onclick="showBase('پایگاه امام خمینی')">🪖 پایگاه بسیج</button>
+        </div>
+    </div>
+
+    <!-- مسجد ۶ -->
+    <div class="card" data-name="مسجد صاحب الزمان (عج)">
+        <strong>🕌 مسجد صاحب الزمان (عج)</strong>
+        <p>📍تهران، تهرانسر، یکم، پلاک 21 (محله‌ی تهرانسر شمالی) منطقه ۲۱</p>
+        <img src="https://static.neshanmap.ir/places/images/73f/56802_122634--%D9%85%D8%B3%D8%AC%D8%AF-%D8%B5%D8%A7%D8%AD%D8%A8-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%86.jpeg" alt="مسجد صاحب الزمان" />
+
+        <div class="mosque-info">
+        <strong>🛡️ پایگاه بسیج:</strong> پایگاه صاحب الزمان<br>
+        <strong>📘 فعالیت‌ها:</strong> دوره‌های قرآنی، مراسم اعتکاف، جلسات فرهنگی
+        </div>
+
+        <div class="mosque-buttons">
+        <button onclick="showActivities('سخنرانی، دوره اندیشه بسیجی، نماز جماعت')">🎯 فعالیت‌ها</button>
+        <button onclick="showBase('پایگاه صاحب الزمان')">🪖 پایگاه بسیج</button>
+        </div>
+    </div>
+
+    </div><div id="mosqueList" class="section hidden">
+    <h2>🕌 مساجد محله تهرانسر / منطقه ۱۸ 🏘️</h2>
+
+    <div class="search-bar">
+        <input type="text" id="mosqueSearch" placeholder="🔍 جستجوی نام مسجد..." oninput="filterMosques()">
+    </div>
+    <div id="mosqueSearchResult" class="result-message"></div>
+
+    <!-- نمونه مسجدها -->
+    <!-- مسجد ۱ -->
+    <div class="card" data-name="مسجد جامع رسول اکرم">
+        <strong>🕌 مسجد جامع رسول اکرم</strong>
+        <p>📍بلوار شاهد،خیابان دستغیب،خیابان کمندی تهرانسر غربی</p>
+        <img src="https://static.neshanmap.ir/places/images/4c4/145046_322767--%D9%85%D8%B3%D8%AC%D8%AF-%D8%AC%D8%A7%D9%85%D8%B9-%D8%AD%D8%B6%D8%B1%D8%AA-%D8%B1%D8%B3%D9%88%D9%84-%D8%A7%DA%A9%D8%B1%D9%85-(%D8%B5)-%D8%AA%D9%87%D8%B1%D8%A7%D9%86%D8%B3%D8%B1.jpeg" alt="مسجد جامع رسول اکرم" />
+
+        <div class="mosque-info">
+        <strong>🛡️ پایگاه بسیج:</strong> پایگاه فرهنگی فجر<br>
+        <strong>📘 فعالیت‌ها:</strong> کلاس قرآن، جلسات فرهنگی، یادواره شهدا
+        </div>
+
+        <div class="mosque-buttons">
+        <button onclick="showActivities('اردو فرهنگی، یادواره شهدا، کلاس آموزشی')">🎯 فعالیت‌ها</button>
+        <button onclick="showBase('پایگاه فرهنگی فجر')">🪖 پایگاه بسیج</button>
+        </div>
+    </div>
+
+    <!-- مسجد ۲ -->
+    <div class="card" data-name="مسجد شهرک فاطمه زهرا">
+        <strong>🕌 مسجد شهرک فاطمه زهرا (ع)</strong>
+        <p>📍 شهرک فاطمه‌الزهرا، منطقه ۲۱ تهران، بزرگراه متوسلیان (فتح)، نیایش، صداقت، مسجد فاطمه الزهرا س (محله‌ی تهرانسر شرقی)</p>
+        <!-- عکس فرضی / پیشفرض چون عکس دقیق پیدا نشده -->
+        <img src="https://static.neshanmap.ir/places/images/aa9/757616_2609307--%D9%85%D8%B3%D8%AC%D8%AF-%D9%81%D8%A7%D8%B7%D9%85%DB%8C%D9%87.jpeg" alt="مسجد فاطمه زهرا" />
+
+        <div class="mosque-info">
+        <strong>🛡️ پایگاه بسیج:</strong> پایگاه فاطمیون<br>
+        <strong>📘 فعالیت‌ها:</strong> کلاس زنان، آموزش فرهنگی، مراسم مذهبی محلی
+        </div>
+
+        <div class="mosque-buttons">
+        <button onclick="showActivities('کلاس قرآن، جلسات فرهنگی، یادواره شهدا')">🎯 فعالیت‌ها</button>
+        <button onclick="showBase('پایگاه فاطمیون')">🪖 پایگاه بسیج</button>
+        </div>
+    </div>
+
+    <!-- مسجد ۳ -->
+    <div class="card" data-name="مسجد الجواد">
+        <strong>🕌 مسجد الجواد (ع)</strong>
+        <p>📍 بزرگراه فتح، منطقه ۲۱</p>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQluLlvwckBo5wEgqW3SK2Rpa0drNuaJJkWcLqQb04UraeqjZEsfrvmalydHbELVSDevx8&usqp=CAU" alt="مسجد الجواد" />
+
+        <div class="mosque-info">
+        <strong>🛡️ پایگاه بسیج:</strong> (ع) پایگاه امام الجواد<br>
+        <strong>📘 فعالیت‌ها:</strong> هیئت مذهبی، سخنرانی، دوره‌های آموزشی
+        </div>
+
+        <div class="mosque-buttons">
+        <button onclick="showActivities('کلاس زنان، آموزش فرهنگی، مراسم مذهبی محلی')">🎯 فعالیت‌ها</button>
+        <button onclick="showBase('پایگاه امام جواد')">🪖 پایگاه بسیج</button>
+        </div>
+    </div>
+
+    <!-- مسجد ۴ -->
+    <div class="card" data-name="مسجد امام مهدی (عج)">
+        <strong>🕌 مسجد امام مهدی (عج)</strong>
+        <p>📍 تهران، بلوار یاس، نفت جنوبی، بین میدان نفت و پنجاه و سوم (محله‌ی تهرانسر شرقی)</p>
+        <img src="https://static.neshanmap.ir/places/images/952/2381848_10589355_Thumbnail.jpeg" alt="مسجد امام مهدی" />
+
+        <div class="mosque-info">
+        <strong>🛡️ پایگاه بسیج:</strong> پایگاه شهید سهیلی<br>
+        <strong>📘 فعالیت‌ها:</strong> اردو فرهنگی، یادواره شهدا، کلاس آموزشی
+        </div>
+
+        <div class="mosque-buttons">
+        <button onclick="showActivities('کلاس زنان، آموزش فرهنگی، مراسم مذهبی محلی')">🎯 فعالیت‌ها</button>
+        <button onclick="showBase('پایگاه شهید سهیلی')">🪖 پایگاه بسیج</button>
+        </div>
+    </div>
+
+    <!-- مسجد ۵ -->
+    <div class="card" data-name="مسجد امام خمینی">
+        <strong>🕌 مسجد امام خمینی (ره)</strong>
+        <p>📍تهرانسر بلوار یاس روبروی مسکن ویژه شهرک هواپیمایی منطقه ۲۱</p>
+        <img src="https://cdn.balad.ir/poi-images/full/v/161622.jpg" alt="مسجد امام خمینی" />
+
+        <div class="mosque-info">
+        <strong>🛡️ پایگاه بسیج:</strong> پایگاه امام خمینی<br>
+        <strong>📘 فعالیت‌ها:</strong> سخنرانی، دوره اندیشه بسیجی، نماز جماعت
+        </div>
+
+        <div class="mosque-buttons">
+        <button onclick="showActivities('اردو فرهنگی، یادواره شهدا، کلاس آموزشی')">🎯 فعالیت‌ها</button>
+        <button onclick="showBase('پایگاه امام خمینی')">🪖 پایگاه بسیج</button>
+        </div>
+    </div>
+
+    <!-- مسجد ۶ -->
+    <div class="card" data-name="مسجد صاحب الزمان (عج)">
+        <strong>🕌 مسجد صاحب الزمان (عج)</strong>
+        <p>📍تهران، تهرانسر، یکم، پلاک 21 (محله‌ی تهرانسر شمالی) منطقه ۲۱</p>
+        <img src="https://static.neshanmap.ir/places/images/73f/56802_122634--%D9%85%D8%B3%D8%AC%D8%AF-%D8%B5%D8%A7%D8%AD%D8%A8-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%86.jpeg" alt="مسجد صاحب الزمان" />
+
+        <div class="mosque-info">
+        <strong>🛡️ پایگاه بسیج:</strong> پایگاه صاحب الزمان<br>
+        <strong>📘 فعالیت‌ها:</strong> دوره‌های قرآنی، مراسم اعتکاف، جلسات فرهنگی
+        </div>
+
+        <div class="mosque-buttons">
+        <button onclick="showActivities('سخنرانی، دوره اندیشه بسیجی، نماز جماعت')">🎯 فعالیت‌ها</button>
+        <button onclick="showBase('پایگاه صاحب الزمان')">🪖 پایگاه بسیج</button>
+        </div>
+    </div>
+
+    </div>
+
+<div id="games" class="section hidden">
+  <h2>🎮 بازی و سرگرمی</h2>
+
+  <div class="game-cards">
+    <!-- بازی ۱ -->
+    <div class="game-card">
+      <div class="game-header">
+        <span class="game-icon">💡</span>
+        <span class="game-title">چالش چراغ‌ها</span>
+        <span class="game-icon">💡</span>
+      </div>
+      <div class="game-desc">روشن کردن چراغ‌ها با سرعت و هوش! همه چراغی هارو خاموش کنید امتیاز بگیرید</div>
+    <a href="https://median.co/share/yaxkyx#apk" target="_blank" class="game-btn">
+        ▶️ نصب بازی
+    </a>
+
+    <a href="https://amirho3ein313.github.io/LightChallengee/" target="_blank" class="game-btn">
+        ☑️ شروع بازی
+    </a>
+
+    <style>
+        .game-btn {
+            display: block;      /* لینک‌ها را بلوکی می‌کند تا زیر هم قرار بگیرند */
+            margin-bottom: 10px; /* فاصله بین دکمه‌ها */
+        }
+    </style>
+      <div class="game-desc">✅امکان نمایش بازی بدونه نصب وجود دار✅</div>
+      <div class="game-desc">....</div>
+      <div class="game-desc">....</div>
+    </div>
+
+    <!-- بازی ۲ -->
+    <div class="game-card">
+      <div class="game-header">
+        <span class="game-icon"></span>
+        <span class="game-title"></span>
+        <span class="game-icon"></span>
+      </div>
+      <div class="game-desc"></div>
+      <a href="" target="_blank" class="game-btn"></a>
+      <div class="game-desc"></div>
+    </div>
+  </div>
+</div>
+
+
+<div id="smartCamera" class="section hidden">
+  <h2>✨ دوربین های هوشمند ✨</h2>
+
+  <div class="game-cards">
+    <!-- بازی ۱ -->
+    <div class="game-card">
+      <div class="game-header">
+        <span class="game-icon">📷</span>
+        <span class="game-title">معرفی دوربین های هوشمند</span>
+        <span class="game-icon">📷</span>
+      </div>
+
+      <div class="game-desc">دوربین‌های هوشمند با بهره‌گیری از هوش مصنوعی و تحلیل پیشرفته حرکات، امنیت و نظارت شما را به سطحی هوشمند و بی‌نظیر ارتقا می‌دهند.</div>
+    <a href="https://www.aparat.com/v/zvxiruv?refererRef=channel_page" target="_blank" class="game-btn">
+        ▶️ نگاه کلی به پروژه های عملیاتی
+    </a>
+      <div class="game-desc">....</div>
+      <div class="game-desc">....</div>      
+      <div class="game-desc">«شبیه‌ساز حرکتی دوربین مدار بسته» یک سیستم پیشرفته است که با استفاده از زبان برنامه‌نویسی پایتون  طراحی شده و امکان بازآفرینی دقیق فضای یک دوربین نظارتی را به‌صورت کاملاً نرم‌افزاری فراهم می‌کند.</div>
+    <a href="https://search.eitaa.com/?url=https://www.aparat.com/v/uqee3e5" target="_blank" class="game-btn">
+        ▶️شبیه سازی حرکتی بخش اول (نمایش کلی)
+    </a>
+      <div class="game-desc">....</div>
+      <div class="game-desc">....</div>
+    <a href="https://search.eitaa.com/?url=https://aparat.com/v/asbpsdq" target="_blank" class="game-btn">
+        ▶️شبیه سازی حرکتی بخش دوم (تست کارایی)
+    </a>
+      <div class="game-desc">....</div>
+      <div class="game-desc">....</div>
+    <style>
+        .game-btn {
+            display: block;      /* لینک‌ها را بلوکی می‌کند تا زیر هم قرار بگیرند */
+            margin-bottom: 10px; /* فاصله بین دکمه‌ها */
+        }
+    </style>
+      <div class="game-desc">✅جهت دریافت اسکیریپت به لینک زیر مراجعه نمایید✅</div>
+
+    </div>
+
+    <!-- بازی ۲ -->
+    <div class="game-card">
+      <div class="game-header">
+        <span class="game-icon">⚡</span>
+        <span class="game-title">فایل پایتون</span>
+        <span class="game-icon">⚡</span>
+      </div>
+      <div class="game-desc">تحلیل گر تصویری مداربسته</div>
+      <a href="https://github.com/amirho3ein313/CCTV-camera/blob/main/aha1.py" target="_blank" class="game-btn">▶️ دریافت فایل</a>
+      <div class="game-desc">⚠️جهت استفاده، نرم‌افزار نصب شود⚠️</div>
+      <div class="game-desc">⚠️قابل نیاز به ترمینال⚠️</div>
+    </div>
+  </div>
+</div>
+
+</div>
+  <div id="podcast" class="section hidden">
+    <h2>🎧 پادکست روایت ایران</h2>
+
+    <p style="text-align:center; font-size:15px; line-height:1.8;">
+      «صدای ایران… صدایی که باید شنیده شود.»<br>
+      در این بخش می‌توانید پادکست‌های خود را درباره فرهنگ، تاریخ، مردم و زیبایی‌های ایران ارسال کنید.
+    </p>
+
+    <h3 style="color:#004d40; margin-bottom:15px;">📤 آپلود پادکست</h3>
+
+    <p style="font-size:14px; color:#555;">
+      فرمت مجاز: <strong>فقط فایل با پسوند .mp3</strong>
+    </p>
+
+    <input type="file" id="podcastFile" accept=".mp3" 
+          style="margin-top:10px; padding:12px; border-radius:12px; border:1px solid #b2dfdb; width:100%;">
+
+    <button onclick="uploadPodcast()" style="margin-top:20px;">
+      ارسال پادکست
+    </button>
+
+
+    <!-- 🎧 نمونه پادکست شما -->
+    <h3 style="margin-top:35px; color:#004d40;">🎙️ نمونه پادکست</h3>
+
+    <audio controls style="width:100%; margin-top:10px;">
+      <source src="https://uupload.ir/view/dar_dele_sabsabz(2)_04tt.mp3" type="audio/mpeg">
+      مرورگر شما از پخش صوت پشتیبانی نمی‌کند.
+    </audio>
+
+    <a href="https://uupload.ir/view/dar_dele_sabsabz(2)_04tt.mp3"
+      target="_blank"
+      style="display:block;
+              margin-top:15px;
+              text-align:center;
+              font-weight:bold;
+              color:#00796b;">
+      🔗 دانلود / پخش مستقیم پادکست
+    </a>
+
+
+    <!-- 🎧 لیست پادکست‌های آپلود شده -->
+    <div id="podcastList" style="margin-top:40px;">
+      <h3>🎙️ پادکست‌های ارسال شده</h3>
+    </div>
+
+  </div>
+
+
+  <div id="feelings" class="section hidden">
+    <h2>دلنوشته‌ها</h2>
+    <button onclick="openPopup('شهدا')">➕ شهدا</button>
+    <button onclick="openPopup('کشور')">➕ کشور</button>
+    <div id="feelingList"></div>
+  </div>
+
+  <div id="feedback" class="section hidden">
+      
+        <h2>نظرات</h2>
+        <p>شما می‌توانید دیدگاه‌های خود را به‌صورت کاملاً ناشناس ثبت نمایید:</p>
+        <style>
+          a.button-link:hover {
+            background-color: #0056b3;
+          }
+        </style>
+
+        <a href="https://eitaayar.ir/anonymous/aQ1Q.Q14746" class="button-link" style="
+          display: inline-block;
+          padding: 12px 24px;
+          background-color: #004d40;
+          color: #a5d6a7;
+          text-decoration: none;
+          border-radius: 6px;
+          font-weight: bold;
+          font-family: sans-serif;
+          transition: background-color 0.3s;
+        ">
+          ارسال پیشنهادات
+        </a>
+  
+       
+    <style>
+      #satisfactionForm {
+        background: linear-gradient(to bottom right, #ffffff, #f3f3f3);
+        border-radius: 20px;
+        padding: 30px;
+        margin: 40px auto;
+        max-width: 500px;
+        box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+        text-align: center;
+        font-family: "Vazirmatn", sans-serif;
+      }
+
+      #satisfactionForm h3 {
+        margin-bottom: 10px;
+        color: #333;
+        font-size: 18px;
+      }
+
+      #satisfactionForm p {
+        font-size: 14px;
+        color: #555;
+        margin-bottom: 20px;
+      }
+
+      .star-rating {
+        display: flex;
+        justify-content: center;
+        flex-direction: row-reverse;
+        font-size: 30px;
+        gap: 10px;
+        cursor: pointer;
+      }
+
+      .star-rating input {
+        display: none;
+      }
+
+      .star-rating label {
+        color: #ccc;
+        transition: transform 0.2s, color 0.3s;
+      }
+
+      .star-rating input:checked ~ label,
+      .star-rating label:hover,
+      .star-rating label:hover ~ label {
+        color: #ffc107;
+        transform: scale(1.2);
+      }
+
+      .btn-submit-rating {
+        margin-top: 20px;
+        background-color: #004d40;
+        border: none;
+        color: white;
+        padding: 10px 28px;
+        font-size: 15px;
+        border-radius: 12px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+      }
+
+      .btn-submit-rating:hover {
+        background-color: #0056b3;
+      }
+    </style>
+
+    <div id="satisfactionForm">
+      <h3>📋 فرم رضایت‌سنجی خدمات</h3>
+      <p>لطفاً میزان رضایت خود را با انتخاب تعداد ستاره مشخص کنید. نظرات شما باعث بهبود خدمات ما خواهد شد 🙏</p>
+      <form id="serviceSatisfaction" onsubmit="submitSatisfaction(event)">
+        <div class="star-rating">
+          <input type="radio" id="star5" name="rating" value="5"><label for="star5">★</label>
+          <input type="radio" id="star4" name="rating" value="4"><label for="star4">★</label>
+          <input type="radio" id="star3" name="rating" value="3"><label for="star3">★</label>
+          <input type="radio" id="star2" name="rating" value="2"><label for="star2">★</label>
+          <input type="radio" id="star1" name="rating" value="1"><label for="star1">★</label>
+        </div>
+        <button type="submit" class="btn-submit-rating">ثبت امتیاز</button>
+      </form>
+    </div>
+
+    <script>
+      function submitSatisfaction(e) {
+        e.preventDefault();
+        const rating = document.querySelector('input[name="rating"]:checked');
+        if (!rating) return alert("لطفاً یک امتیاز انتخاب کنید ⭐");
+
+        const name = prompt("در صورت تمایل، نام شما (اختیاری):") || "ناشناس";
+
+        fetch("https://script.google.com/macros/s/AKfycbzUNtgJREtpXFLizjJ0q3oz8myLAibp5M8UCY2IKKm4ye42WqGSeClLpE01IGvTLtSViQ/exec", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ type: "satisfaction", name, rating: rating.value })
+        })
+        .then(res => res.text())
+        .then(() => {
+          alert("از ثبت امتیاز شما سپاسگزاریم 🌟");
+          document.getElementById("serviceSatisfaction").reset();
+        })
+        .catch(() => {
+          alert("از ثبت امتیاز شما سپاسگزاریم 🌟");
+        });
+      }
+    </script>
+    
+  </div>
+  <div id="adminLogin" class="section hidden">
+    <h2>مدیریت نرم افزار روایت ایران</h2>
+    <div>ورود به عنوان مدیر :</div>
+    <input type="text" id="adminUser" placeholder="نام کاربری" />
+    <input type="password" id="adminPass" placeholder="رمز عبور" />
+    <button onclick="loginAdmin()">ورود</button>
+  </div>
+
+  <div id="adminPanel" class="section hidden">
+    <h2>سلام امیر حسین ، به اپلیکیشن خوش آمدی</h2>
+    <div id="adminMessages"></div>
+  </div>
+<!-- پاپ‌آپ خروج شیک -->
+<div id="exitPopup" style="
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  font-family: 'Vazir', sans-serif;
+  ">
+  
+  <div style="
+    background: #fff;
+    padding: 24px 20px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 350px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    animation: fadeIn 0.3s ease;">
+    
+    <div style="font-size: 36px; margin-bottom: 12px;">❓</div>
+    
+    <h3 style="font-size: 16px; margin-bottom: 12px; color: #333;">
+      آیا مطمئن هستید که می‌خواهید خارج شوید؟
+    </h3>
+    
+    <p style="font-size: 14px; color: #666; margin-bottom: 24px;">
+      در صورت تأیید، برنامه بسته خواهد شد.
+    </p>
+    
+    <div style="display: flex; justify-content: space-between; gap: 10px;">
+      <button onclick="closeExitPopup()" style="
+        flex: 1;
+        background: #e0e0e0;
+        color: #333;
+        border: none;
+        padding: 10px;
+        border-radius: 10px;
+        font-weight: 600;
+        cursor: pointer;">
+        لغو
+      </button>
+      
+      <button onclick="exitApp()" style="
+        flex: 1;
+        background: #d32f2f;
+        color: white;
+        border: none;
+        padding: 10px;
+        border-radius: 10px;
+        font-weight: 600;
+        cursor: pointer;">
+        خروج
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- انیمیشن fade-in -->
+<style>
+  @keyframes fadeIn {
+    from { transform: scale(0.95); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+  }
+</style>
+
+<!-- اسکریپت نمایش پاپ‌آپ -->
+<script>
+// EXIT
+  function openExitPopup() {
+    document.getElementById('exitPopup').style.display = 'flex';
+  }
+  function closeExitPopup() {
+    document.getElementById('exitPopup').style.display = 'none';
+  }
+  function exitApp() {
+    document.body.classList.add('exit-fade');
+    setTimeout(() => {
+      alert('برنامه بسته شد.');
+      window.close && window.close();
+    }, 1000);
+  }
+</script>
+<script>
+/* JS: تولید تامبنِیل‌ها و کنترل modal اسلایدشو */
+(function(){
+  const cards = document.querySelectorAll('.safe-card');
+  const modal = document.getElementById('safeModal');
+  const bigImg = modal.querySelector('img.big');
+  const dotsWrap = modal.querySelector('.dots');
+  const prevBtn = modal.querySelector('.prevBtn');
+  const nextBtn = modal.querySelector('.nextBtn');
+  const closeBtn = modal.querySelector('.closeBtn');
+
+  let currentImgs = [];       // عکس‌های کارت انتخاب‌شده
+  let currentIndex = 0;
+
+  // تولید تامبنِیل‌ها برای هر کارت
+  cards.forEach((card, cardIdx) => {
+    let raw = card.getAttribute('data-images') || '[]';
+    let imgs;
+    try { imgs = JSON.parse(raw); } catch(e){ imgs = []; }
+    const thumbsContainer = card.querySelector('.thumbs');
+
+    imgs.forEach((url, i) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.setAttribute('aria-label', 'باز کردن تصویر ' + (i+1));
+      const img = document.createElement('img');
+      img.src = url;
+      img.alt = card.querySelector('h3')?.textContent + ' — تصویر ' + (i+1);
+      btn.appendChild(img);
+
+      btn.addEventListener('click', () => {
+        openModal(imgs, i);
+      });
+
+      thumbsContainer.appendChild(btn);
+    });
+
+    // اگر هیچ تصویری وجود ندارد: نشانگر پیش‌فرض
+    if (imgs.length === 0) {
+      const placeholder = document.createElement('div');
+      placeholder.style.padding = '18px';
+      placeholder.style.color = '#666';
+      placeholder.textContent = 'عکسی برای این مکان ثبت نشده';
+      thumbsContainer.appendChild(placeholder);
+    }
+  });
+
+  // باز کردن modal و نمایش تصویر i از لیست imgs
+  function openModal(imgs, i){
+    currentImgs = imgs.slice();
+    currentIndex = i || 0;
+    renderModal();
+    modal.classList.add('show');
+    modal.setAttribute('aria-hidden', 'false');
+    // focus مدیریت
+    closeBtn.focus();
+  }
+
+  // رندر تصویر و دات‌ها
+  function renderModal(){
+    bigImg.src = currentImgs[currentIndex] || '';
+    bigImg.alt = 'تصویر ' + (currentIndex+1);
+    // ساخت دات‌ها
+    dotsWrap.innerHTML = '';
+    currentImgs.forEach((_, idx) => {
+      const d = document.createElement('span');
+      d.className = 'dot' + (idx === currentIndex ? ' active' : '');
+      d.setAttribute('role','tab');
+      d.setAttribute('aria-selected', idx === currentIndex ? 'true' : 'false');
+      d.addEventListener('click', ()=> {
+        currentIndex = idx; renderModal();
+      });
+      dotsWrap.appendChild(d);
+    });
+  }
+
+  function prev() {
+    if (!currentImgs.length) return;
+    currentIndex = (currentIndex - 1 + currentImgs.length) % currentImgs.length;
+    renderModal();
+  }
+  function next() {
+    if (!currentImgs.length) return;
+    currentIndex = (currentIndex + 1) % currentImgs.length;
+    renderModal();
+  }
+
+  prevBtn.addEventListener('click', prev);
+  nextBtn.addEventListener('click', next);
+  closeBtn.addEventListener('click', closeModal);
+
+  // بستن با کلیک روی بکدراپ
+  modal.addEventListener('click', (e) => {
+    if (e.target === modal) closeModal();
+  });
+  // بستن با Escape و ناوبری با ← →
+  document.addEventListener('keydown', (e) => {
+    if (!modal.classList.contains('show')) return;
+    if (e.key === 'Escape') closeModal();
+    if (e.key === 'ArrowLeft') prev();
+    if (e.key === 'ArrowRight') next();
+  });
+
+  function closeModal(){
+    modal.classList.remove('show');
+    modal.setAttribute('aria-hidden','true');
+    bigImg.src = '';
+    currentImgs = [];
+  }
+
+  // اگر می‌خوای اسلایدشو خودکار بذاری، این بخش را فعال کن:
+  // let autoplayTimer = null;
+  // function startAutoplay() {
+  //   stopAutoplay();
+  //   autoplayTimer = setInterval(next, 4500);
+  // }
+  // function stopAutoplay() { if (autoplayTimer) { clearInterval(autoplayTimer); autoplayTimer = null; } }
+  // modal.addEventListener('mouseenter', stopAutoplay);
+  // modal.addEventListener('mouseleave', startAutoplay);
+  // در openModal() می‌تونی startAutoplay() رو صدا بزنی.
+
+})();
+</script>
+<script>
+/* نمایش و پنهان کردن بخش‌ها */
+function showSection(sectionId) {
+  let all = document.querySelectorAll('.section');
+  all.forEach(sec => sec.style.display = "none");
+
+  document.getElementById(sectionId).style.display = "block";
+}
+
+/* جستجوی مساجد */
+function filterMosques() {
+  let search = document.getElementById('mosqueSearch').value.trim();
+  let cards = document.querySelectorAll('#mosqueList .card');
+  let resultBox = document.getElementById('mosqueSearchResult');
+
+  let found = 0;
+
+  cards.forEach(card => {
+    let name = card.getAttribute("data-name");
+    if (name.includes(search)) {
+      card.style.display = "block";
+      found++;
+    } else {
+      card.style.display = "none";
+    }
+  });
+
+  resultBox.innerText = search !== "" && found === 0 ? "مسجدی با این نام پیدا نشد." : "";
+}
+
+function showActivities(name) {
+    console.log("فعالیت انتخاب‌شده:", name);
+    // می‌توانید بر اساس name کاری انجام دهید
+}
+
+
+function showBase(name) {
+  onsole.log("پایگاه بسیج :", name);
+}
+</script>
+<script>
+function showSection(sectionId) {
+  const sections = document.querySelectorAll('.section');
+  sections.forEach(sec => sec.style.display = 'none');
+
+  document.getElementById(sectionId).style.display = 'block';
+}
+
+function filterMosques() {
+  const query = document.getElementById('mosqueSearch').value.trim();
+  const cards = document.querySelectorAll('#mosqueList .card');
+  const resultBox = document.getElementById('mosqueSearchResult');
+  let count = 0;
+
+  cards.forEach(card => {
+    const name = card.getAttribute('data-name');
+    if(name.includes(query)) {
+      card.style.display = 'block';
+      count++;
+    } else {
+      card.style.display = 'none';
+    }
+  });
+
+  resultBox.innerText = query !== "" && count === 0 ? "مسجدی با این نام پیدا نشد." : "";
+}
+
+function showActivities(id) {
+  alert(`نمایش فعالیت‌های مسجد : ${id}`);
+}
+
+function showBase(id) {
+  alert(`نام پایگاه بسیج مسجد : ${id}`);
+}
+</script>
+<script>
+function uploadPodcast() {
+  const fileInput = document.getElementById("podcastFile");
+  const file = fileInput.files[0];
+
+  if (!file) {
+    alert("لطفاً یک فایل انتخاب کنید.");
+    return;
+  }
+
+  if (file.type !== "audio/mpeg") {
+    alert("فقط فایل MP3 قابل قبول است.");
+    return;
+  }
+
+  const reader = new FileReader();
+  reader.onload = function(e) {
+    const dataURL = e.target.result;
+
+    // ذخیره در localStorage
+    let podcasts = JSON.parse(localStorage.getItem("iranApp_podcasts")) || [];
+    podcasts.push({ name: file.name, url: dataURL });
+    localStorage.setItem("iranApp_podcasts", JSON.stringify(podcasts));
+
+    alert("پادکست با موفقیت ثبت شد 🎧");
+    displayPodcasts();
+  };
+
+  reader.readAsDataURL(file);
+}
+
+function displayPodcasts() {
+  const listDiv = document.getElementById("podcastList");
+  let podcasts = JSON.parse(localStorage.getItem("iranApp_podcasts")) || [];
+
+  let html = "<h3>🎙️ پادکست‌های ارسال شده</h3>";
+
+  podcasts.forEach((p, index) => {
+    html += `
+      <div class="card">
+        <strong>${p.name}</strong>
+        <audio controls style="width:100%; margin-top:10px;">
+          <source src="${p.url}" type="audio/mpeg">
+        </audio>
+      </div>
+    `;
+  });
+
+  listDiv.innerHTML = html;
+}
+
+window.onload = function() {
+  displayPodcasts();
+};
+</script>
+
+<style>
+  #contactUs {
+    padding: 30px;
+    max-width: 600px;
+    margin: auto;
+    font-family: 'Vazir', sans-serif;
+    color: #333;
+  }
+  #contactUs h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 700;
+    font-size: 28px;
+    color: #004d40;
+  }
+  #contactUs p {
+    text-align: center;
+    max-width: 100%;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+  }
+  .contact-item:not(:last-child) {
+    margin-bottom: 15px; /* یا هر عدد دلخواه */
+  }
+
+  .contact-item {
+    display: flex;
+    align-items: center;
+    background: #00796b;
+    color: #fff;
+    border-radius: 12px;
+    padding: 15px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  .contact-item svg {
+    width: 28px;
+    height: 28px;
+    margin-right: 15px;
+    flex-shrink: 0;
+  }
+  .contact-item span {
+    flex-grow: 1;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .contact-item button {
+    background: #004d40;
+    border: none;
+    color: white;
+    font-weight: 700;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 12px;
+    transition: background-color 0.3s ease;
+  }
+  /* ریسپانسیو برای موبایل */
+  @media (max-width: 480px) {
+    #contactUs {
+      padding: 20px 15px;
+      max-width: 100%;
+    }
+    #contactUs h2 {
+      font-size: 24px;
+    }
+    #contactUs p {
+      font-size: 14px;
+      margin-bottom: 30px;
+    }
+    .contact-item {
+      padding: 10px 15px;
+    }
+    .contact-item svg {
+      width: 20px;
+      height: 20px;
+      margin-right: 10px;
+    }
+    .contact-item span {
+      font-size: 11px;
+    }
+    .contact-item button {
+      padding: 6px 12px;
+      font-size: 11px;
+    }
+  }
+</style>
+    <div id="contactUs" class="section hidden">
+    
+      <h2>ارتباط با مجموعه</h2>
+      <p>
+        ما همیشه آماده شنیدن نظرات، سوالات و پیشنهادات شما هستیم.<br>
+        لطفاً از طریق راه‌های زیر با ما در ارتباط باشید تا در اسرع وقت پاسخگوی شما باشیم.
+      </p>
+
+      <div>
+        <div class="contact-item" onclick="window.location.href='mailto:a42464849@gmail.com'">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span>. ایمیل پشتیبانی </span>
+          <button>ارسال ایمیل</button>
+        </div>
+
+        <div class="contact-item" onclick="window.open('https://eitaa.com/amirhossein_amani', '_blank')">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2h-3l-4 4v-4H7a2 2 0 0 1-2-2v-2"/></svg>
+          <span>. پشتیبانی ایتا </span>
+          <button>مراجعه به ایتا</button>
+        </div>
+
+        <div class="contact-item" onclick="window.open('https://t.me/Amir_devstudio', '_blank')">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M22 2L11 13"></path><path d="M22 2L15 22L11 13L2 9L22 2Z"/></svg>
+          <span>. پشتیبانی تلگرام </span>
+          <button>مراجعه به تلگرام</button>
+        </div>
+
+      </div>
+    
+    </div>
+
+  <div id="about" class="section hidden">
+    <h2>درباره ما</h2>
+    <p>روایت ایران یک پلتفرم مستقل و مردمی است که با هدف ترویج گفت‌وگو، هم‌اندیشی و تبادل آزاد دیدگاه‌ها میان ایرانیان شکل گرفته است. ما بر این باوریم که هر فرد، فارغ از گرایش، باور یا پیشینه‌اش، شایسته آن است که صدایش شنیده شود. از این‌رو، تلاش ما بر آن است تا بستری امن، محترمانه با رعایت اصول اخلاقی، احترام متقابل و گفتمان سازنده فراهم کنیم تا همه‌ی مردم ایران بتوانندتجربیات خود را با دیگران در میان بگذارند.</p>
+  
+      <style>
+        .stats-section {
+          padding: 40px 20px;
+          text-align: center;
+          background: linear-gradient(to bottom, #f9f9f9, #fff);
+        }
+
+        .stats-section h2 {
+          font-size: 24px;
+          margin-bottom: 30px;
+          color: #333;
+        }
+
+        .stats-container {
+          display: flex;
+          justify-content: center;
+          gap: 40px;
+          flex-wrap: wrap;
+        }
+
+        .stat-circle {
+          width: 130px;
+          height: 130px;
+          position: relative;
+          border-radius: 50%;
+          background: conic-gradient(#004d40 var(--progress), #eee 0%);
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 22px;
+          font-weight: bold;
+          color: #004d40;
+          margin: 0 auto 10px;
+          transition: all 0.4s ease;
+        }
+
+
+        .stat-circle::after {
+          content: "";
+          position: absolute;
+          width: 90px;
+          height: 90px;
+          background: white;
+          border-radius: 50%;
+        }
+
+        .stat-number {
+          position: absolute;
+          z-index: 2;
+        }
+
+        .stat-label {
+          font-size: 14px;
+          color: #444;
+          margin-top: 8px;
+        }
+      </style>
+
+    <section class="stats-section">
+      <h2>🏆دستاوردهای ما🏆</h2>
+      <div class="stats-container">
+        <div>
+          <div class="stat-circle" style="--progress: 20%">
+            <div class="stat-number" data-target="500">0</div>
+          </div>
+          <div class="stat-label">تعداد پیام‌های ارسالی</div>
+        </div>
+        <div>
+          <div class="stat-circle" style="--progress: 60%">
+            <div class="stat-number" data-target="120">0</div>
+          </div>
+          <div class="stat-label">کاربران فعال</div>
+        </div>
+        <div>
+          <div class="stat-circle" style="--progress: 85%">
+            <div class="stat-number" data-target="75">0</div>
+          </div>
+          <div class="stat-label">درصد رضایت کاربران</div>
+        </div>
+      </div>
+    </section>
+    <script>
+        function showSection(id) {
+            // ابتدا همه بخش‌ها را مخفی کن
+            const sections = document.querySelectorAll('[id]');
+            sections.forEach(sec => sec.style.display = 'none');
+
+            // سپس بخش مورد نظر را نمایش بده
+            const el = document.getElementById(id);
+            if(el) el.style.display = 'block';
+        }
+    </script>
+    <script>
+      // شمارنده انیمیشنی اعداد
+      function animateNumbers() {
+        const counters = document.querySelectorAll(".stat-number");
+        counters.forEach(counter => {
+          const update = () => {
+            const target = +counter.dataset.target;
+            const current = +counter.innerText;
+            const increment = Math.ceil(target / 50);
+
+            if (current < target) {
+              counter.innerText = current + increment;
+              setTimeout(update, 30);
+            } else {
+              counter.innerText = target;
+            }
+          };
+          update();
+        });
+      }
+
+      // اجرا فقط هنگام اسکرول به اون بخش
+      const section = document.querySelector(".stats-section");
+      let hasAnimated = false;
+      window.addEventListener("scroll", () => {
+        const rect = section.getBoundingClientRect();
+        if (!hasAnimated && rect.top < window.innerHeight - 100) {
+          animateNumbers();
+          hasAnimated = true;
+        }
+      });
+    </script>
+  </div>
+<div id="popup" class="hidden">
+  <h3 id="popupTitle"></h3>
+  <input type="text" id="popupSubject" placeholder="نام یا موضوع">
+  <textarea id="popupContent" placeholder="متن دلنوشته..."></textarea>
+  <button onclick="submitFeeling()">ثبت</button>
+  <button onclick="closePopup()">بستن</button>
+</div>
+</main>
+<footer id="footer">تمام حقوق این پلتفرم برای رویداد تولید محتوای دیجیتال مطقه 18 محفوظ است © 2025</footer>
+<div id="footer">
+  <a href="#" target="_blank">
+    A . H . A
+  </a>
+</div>
+<script>
+function showSection(id) {
+    document.querySelectorAll('.section').forEach(s => s.style.display='none');
+    document.getElementById(id).style.display='block';
+}
+
+function startGame(gameName) {
+    if(gameName === 'lightsChallenge') {
+        alert('شروع چالش چراغ‌ها 💡');
+    } else if(gameName === 'fastSpeakChallenge') {
+        alert('شروع چالش سریع بگو ⚡');
+    }
+}
+</script>
+<script>
+ const STORAGE_KEYS = {
+  messages: "iranApp_messages",
+  expansions: "iranApp_expansions",
+  commanderReactions: "iranApp_commanderReactions",
+  feelings: "iranApp_feelings"
+};
+
+let messages = JSON.parse(localStorage.getItem(STORAGE_KEYS.messages)) || [];
+let expansions = JSON.parse(localStorage.getItem(STORAGE_KEYS.expansions)) || [];
+let commanderReactions = JSON.parse(localStorage.getItem(STORAGE_KEYS.commanderReactions)) || {
+  0: { salavat: 0, ziarat: 0, fateha: 0, quran: 0 },
+  1: { salavat: 0, ziarat: 0, fateha: 0, quran: 0 },
+  2: { salavat: 0, ziarat: 0, fateha: 0, quran: 0 }
+};
+let feelings = JSON.parse(localStorage.getItem(STORAGE_KEYS.feelings)) || [];
+
+function toggleMenu() {
+  document.getElementById("menu").classList.toggle("show");
+}
+
+function loadDataFromSheet() {
+  fetch("https://script.google.com/macros/s/AKfycbzUNtgJREtpXFLizjJ0q3oz8myLAibp5M8UCY2IKKm4ye42WqGSeClLpE01IGvTLtSViQ/exec")
+    .then(res => res.json())
+    .then(data => {
+      messages = data.messages || [];
+      expansions = data.expansions || [];
+      feelings = data.feelings || [];
+      commanderReactions = data.commanderReactions || commanderReactions;
+
+      localStorage.setItem(STORAGE_KEYS.messages, JSON.stringify(messages));
+      localStorage.setItem(STORAGE_KEYS.expansions, JSON.stringify(expansions));
+      localStorage.setItem(STORAGE_KEYS.feelings, JSON.stringify(feelings));
+      localStorage.setItem(STORAGE_KEYS.commanderReactions, JSON.stringify(commanderReactions));
+
+      loadExpansions();
+      loadMessages();
+      loadFeelings();
+      renderCommanderCounts();
+    })
+    .catch(console.error);
+}
+
+
+function showSection(id) {
+  toggleMenu();
+  const sections = document.querySelectorAll("main > div.section");
+  sections.forEach(s => s.classList.add("hidden"));
+  document.getElementById(id).classList.remove("hidden");
+  if(id === "expand") loadExpansions();
+  else if(id === "messages") loadMessages();
+  else if(id === "commanders") renderCommanderCounts();
+  else if(id === "feelings") loadFeelings();
+  else if(id === "adminPanel") renderAdminPanel();
+}
+
+const anonRadios = document.getElementsByName("anon");
+const nameField = document.getElementById("nameField");
+anonRadios.forEach(radio => {
+  radio.addEventListener("change", () => {
+    nameField.classList.toggle("hidden", radio.value === "yes");
+    if (radio.value === "yes") nameField.value = "";
+  });
+});
+
+
+// DARK MODE
+function toggleDarkMode() {
+  document.body.classList.toggle('dark');
+  localStorage.setItem('iran_dark', '' + document.body.classList.contains('dark'));
+  const btn = document.getElementById('darkToggleBtn');
+  btn.innerText = document.body.classList.contains('dark') ? '☀️ حالت روز' : '🌙 حالت شب';
+}
+function restoreDarkMode() {
+  if (localStorage.getItem('iran_dark') === 'true') {
+    document.body.classList.add('dark');
+    document.getElementById('darkToggleBtn').innerText = '☀️ حالت روز';
+  }
+}
+
+// SPLASH
+function initSplash(){
+  const splash=document.getElementById('splash');
+  setTimeout(()=> splash.querySelector('.splash-inner').classList.add('splash-animate'),200);
+  setTimeout(()=> splash.classList.add('splash-fade'),2200);
+  setTimeout(()=> splash.remove(),3500);
+}
+
+let users2 = JSON.parse(localStorage.getItem("users2") || "[]");
+let loginCaptchaVal = "", regCaptchaVal = "";
+
+function openLogin() {
+    document.getElementById("newLoginBack").classList.remove("hidden");
+    setTimeout(() => document.getElementById("newModal").classList.add("show"), 20);
+    makeLoginCaptcha2();
+}
+
+function closeLogin2() {
+    document.getElementById("newModal").classList.remove("show");
+    setTimeout(() => document.getElementById("newLoginBack").classList.add("hidden"), 300);
+}
+
+function randomCap() {
+    let c="", chars="ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+    for(let i=0;i<5;i++) c+=chars[Math.floor(Math.random()*chars.length)];
+    return c;
+}
+
+function makeLoginCaptcha2() {
+    loginCaptchaVal = randomCap();
+    const captcha = document.getElementById('loginCaptcha2');
+    captcha.classList.add('update');
+    captcha.textContent = loginCaptchaVal;
+    setTimeout(() => captcha.classList.remove('update'), 500);
+}
+
+function makeRegCaptcha2() {
+    regCaptchaVal = randomCap();
+    const captcha = document.getElementById('regCaptcha2');
+    captcha.classList.add('update');
+    captcha.textContent = regCaptchaVal;
+    setTimeout(() => captcha.classList.remove('update'), 500);
+}
+
+function switchRegister2() {
+    document.getElementById("loginBox2").classList.add("hidden");
+    document.getElementById("registerBox2").classList.remove("hidden");
+    document.getElementById("modalTitle").innerText = "ثبت نام";
+    makeRegCaptcha2();
+}
+
+// ثبت‌نام
+function doRegister2() {
+    let u=document.getElementById("regUser2").value.trim();
+    let p=document.getElementById("regPass2").value;
+    let p2=document.getElementById("regPass22").value;
+    let c=document.getElementById("regCaptchaInput2").value.trim().toUpperCase();
+    let msg=document.getElementById("regMsg2");
+    msg.innerHTML="";
+
+    if(!u||!p||!p2) return msg.innerHTML="<div class='error'>تمام فیلدها لازم است.</div>";
+    if(p!==p2) return msg.innerHTML="<div class='error'>رمزها یکسان نیستند.</div>";
+    if(c!==regCaptchaVal) return msg.innerHTML="<div class='error'>کپچا اشتباه است.</div>";
+    if(users2.find(x=>x.user===u)) return msg.innerHTML="<div class='error'>کاربر وجود دارد.</div>";
+
+    users2.push({user:u, pass:p});
+    localStorage.setItem("users2",JSON.stringify(users2));
+    msg.innerHTML="<div class='success'>ثبت‌نام موفق!</div>";
+
+    setTimeout(()=>{
+        document.getElementById("registerBox2").classList.add("hidden");
+        document.getElementById("loginBox2").classList.remove("hidden");
+        document.getElementById("modalTitle").innerText="ورود";
+        makeLoginCaptcha2();
+        document.getElementById("regUser2").value="";
+        document.getElementById("regPass2").value="";
+        document.getElementById("regPass22").value="";
+        document.getElementById("regCaptchaInput2").value="";
+        document.getElementById("regMsg2").innerHTML="";
+    },1000);
+}
+
+// ورود
+function doLogin2() {
+    let u=document.getElementById("logUser2").value.trim();
+    let p=document.getElementById("logPass2").value;
+    let c=document.getElementById("loginCaptchaInput2").value.trim().toUpperCase();
+    let msg=document.getElementById("loginMsg2");
+    msg.innerHTML="";
+
+    if(!u||!p) return msg.innerHTML="<div class='error'>تمام فیلدها لازم است.</div>";
+    if(c!==loginCaptchaVal) return msg.innerHTML="<div class='error'>کپچا اشتباه است.</div>";
+
+    let user = users2.find(x=>x.user===u && x.pass===p);
+    if(!user) return msg.innerHTML="<div class='error'>اطلاعات اشتباه است.</div>";
+
+    msg.innerHTML="<div class='success'>ورود موفق!</div>";
+    setTimeout(()=>{
+        closeLogin2();
+        document.getElementById("logUser2").value="";
+        document.getElementById("logPass2").value="";
+        document.getElementById("loginCaptchaInput2").value="";
+        document.getElementById("loginMsg2").innerHTML="";
+    },600);
+}
+
+// ورود مهمان
+function guestLogin2() {
+    alert("ورود مهمان موفق!");
+    closeLogin2();
+}
+
+
+// FADE-UP ON SCROLL
+function initFadeUpObserver() {
+  document.querySelectorAll('.fade-up').forEach(el => {
+    if (el.getBoundingClientRect().top < window.innerHeight - 50) el.classList.add('show');
+  });
+  window.addEventListener('scroll', () => {
+    document.querySelectorAll('.fade-up').forEach(el => {
+      if (el.getBoundingClientRect().top < window.innerHeight - 40) el.classList.add('show');
+    });
+  });
+}
+
+// HEADER SHRINK
+let lastScroll = 0;
+window.addEventListener('scroll', () => {
+  let cur = window.scrollY;
+  const h = document.querySelector('header');
+  if (cur > lastScroll && cur > 80) h.classList.add('smart');
+  else h.classList.remove('smart');
+  lastScroll = cur;
+});
+
+function sendToSheet(name, text) {
+  fetch("https://script.google.com/macros/s/AKfycbzUNtgJREtpXFLizjJ0q3oz8myLAibp5M8UCY2IKKm4ye42WqGSeClLpE01IGvTLtSViQ/exec", {
+    method: "POST",
+    body: JSON.stringify({ name, text }),
+    headers: { "Content-Type": "application/json" }
+  })
+  .then(res => res.text())
+  .then(console.log)
+  .catch(console.error);
+}
+
+function submitExpansion() {
+  const text = document.getElementById("expandText").value.trim();
+  if (text.length < 3) return alert("لطفا ادامه جمله را وارد کنید.");
+  const anon = document.querySelector('input[name="anon"]:checked').value;
+  const name = anon === "no" ? nameField.value.trim() || "ناشناس" : "ناشناس";
+  const msg = { text, name, date: new Date().toISOString() };
+  expansions.push(msg);
+  messages.unshift(msg);
+  localStorage.setItem(STORAGE_KEYS.expansions, JSON.stringify(expansions));
+  localStorage.setItem(STORAGE_KEYS.messages, JSON.stringify(messages));
+  sendToSheet(name, text);
+  loadExpansions();
+  loadMessages();
+  document.getElementById("expandText").value = "";
+  nameField.value = "";
+}
+
+function loadExpansions() {
+  const container = document.getElementById("expansions");
+  container.innerHTML = expansions.map(item => `
+    <div class="card">
+      <strong>${item.name}:</strong> ${item.text}
+      <div class='reaction-btns'>
+        <button onclick="this.innerText = '❤️ ' + ((parseInt(this.innerText.split(' ')[1]||0) + 1))">❤️ 0</button>
+        <button onclick="this.innerText = '💔 ' + ((parseInt(this.innerText.split(' ')[1]||0) + 1))">💔 0</button>
+        <button onclick="this.innerText = '👍 ' + ((parseInt(this.innerText.split(' ')[1]||0) + 1))">👍 0</button>
+        <button onclick="this.innerText = '👎 ' + ((parseInt(this.innerText.split(' ')[1]||0) + 1))">👎 0</button>
+        <button onclick="this.innerText = '🙏 ' + ((parseInt(this.innerText.split(' ')[1]||0) + 1))">🙏 0</button>
+      </div>
+    </div>`).join("");
+}
+
+function loadMessages() {
+  const container = document.getElementById("messageList");
+  container.innerHTML = messages.map(msg => `
+    <div class="card">
+      <strong>${msg.name}:</strong> ${msg.text}
+      <div class='reaction-btns'>
+        <button onclick="this.innerText = '❤️ ' + ((parseInt(this.innerText.split(' ')[1]||0) + 1))">❤️ 0</button>
+        <button onclick="this.innerText = '💔 ' + ((parseInt(this.innerText.split(' ')[1]||0) + 1))">💔 0</button>
+        <button onclick="this.innerText = '👍 ' + ((parseInt(this.innerText.split(' ')[1]||0) + 1))">👍 0</button>
+        <button onclick="this.innerText = '👎 ' + ((parseInt(this.innerText.split(' ')[1]||0) + 1))">👎 0</button>
+        <button onclick="this.innerText = '🙏 ' + ((parseInt(this.innerText.split(' ')[1]||0) + 1))">🙏 0</button>
+      </div>
+    </div>`).join("");
+}
+
+function incrementCommanderReaction(commanderId, reactionType) {
+  commanderReactions[commanderId][reactionType]++;
+  localStorage.setItem(STORAGE_KEYS.commanderReactions, JSON.stringify(commanderReactions));
+  renderCommanderCounts();
+}
+
+function renderCommanderCounts() {
+  for (let id = 0; id <= 2; id++) {
+    const c = commanderReactions[id];
+    const container = document.getElementById(`commander-count-${id}`);
+    if(container){
+      container.innerHTML = `صلوات: ${c.salavat} | زیارت عاشورا: ${c.ziarat} | فاتحه: ${c.fateha} | صفحه قرآن: ${c.quran}`;
+    }
+  }
+}
+
+let currentFeelingType = "";
+function openPopup(type) {
+  currentFeelingType = type;
+  document.getElementById("popupTitle").textContent = `دلنوشته برای ${type}`;
+  document.getElementById("popup").classList.remove("hidden");
+}
+function closePopup() {
+  document.getElementById("popup").classList.add("hidden");
+}
+function submitFeeling() {
+  const subject = document.getElementById("popupSubject").value.trim();
+  const content = document.getElementById("popupContent").value.trim();
+  if (subject && content) {
+    const entry = { type: currentFeelingType, subject, content };
+    feelings.unshift(entry);
+    localStorage.setItem(STORAGE_KEYS.feelings, JSON.stringify(feelings));
+    loadFeelings();
+    closePopup();
+  }
+}
+
+function loadFeelings() {
+  const container = document.getElementById("feelingList");
+  container.innerHTML = feelings.map(item => `
+    <div class="card">
+      <strong>${item.type} - ${item.subject}</strong><p>${item.content}</p>
+    </div>`).join("");
+}
+
+function loginAdmin() {
+  const user = document.getElementById("adminUser").value.trim();
+  const pass = document.getElementById("adminPass").value.trim();
+  if(user === "amirhossein" && pass === "123456"){
+    alert("ورود موفق");
+    document.getElementById("adminLogin").classList.add("hidden");
+    document.getElementById("adminPanel").classList.remove("hidden");
+    showSection("adminPanel");
+    renderAdminPanel();
+  } else {
+    alert("نام کاربری یا رمز اشتباه است");
+  }
+}
+
+function renderAdminPanel() {
+  const panel = document.getElementById("adminMessages");
+  panel.innerHTML = "<h3>پیام‌های گسترش جمله</h3>" + expansions.map((e, i) => `
+    <div class="card">
+      <strong>${e.name}:</strong> ${e.text}<br>
+      <button onclick="editExpansion(${i})">✏️ ویرایش</button>
+      <button onclick="deleteExpansion(${i})">🗑️ حذف</button>
+    </div>`).join("") +
+    "<h3>دلنوشته‌ها</h3>" + feelings.map((f, i) => `
+    <div class="card">
+      <strong>${f.type} - ${f.subject}</strong><p>${f.content}</p>
+      <button onclick="deleteFeeling(${i})">🗑️ حذف</button>
+    </div>`).join("");
+}
+
+function editExpansion(index) {
+  const newText = prompt("ویرایش پیام:", expansions[index].text);
+  if(newText) {
+    expansions[index].text = newText;
+    localStorage.setItem(STORAGE_KEYS.expansions, JSON.stringify(expansions));
+    renderAdminPanel();
+    loadExpansions();
+  }
+}
+
+function deleteExpansion(index) {
+  if(confirm("آیا از حذف مطمئن هستید؟")) {
+    expansions.splice(index, 1);
+    localStorage.setItem(STORAGE_KEYS.expansions, JSON.stringify(expansions));
+    renderAdminPanel();
+    loadExpansions();
+  }
+}
+
+function deleteFeeling(index) {
+  if(confirm("دلنوشته حذف شود؟")) {
+    feelings.splice(index, 1);
+    localStorage.setItem(STORAGE_KEYS.feelings, JSON.stringify(feelings));
+    renderAdminPanel();
+    loadFeelings();
+  }
+}
+
+showSection("expand");
+renderCommanderCounts();
+// INIT ON LOAD
+window.addEventListener('load', () => {
+  loadExpansions(); loadMessages();
+  initSplash();
+  initFadeUpObserver();
+  restoreDarkMode();
+  displayPodcasts();
+});
+</script>
+</body>
+</html>
